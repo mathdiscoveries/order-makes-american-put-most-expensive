@@ -77,7 +77,7 @@ sources:
     location: "https://doi.org/10.1017/S002190020003148X"
     relationship: background
     author_endorsement: not-contacted
-    note: "Separating independent reward distributions by an auxiliary observation."
+    note: "Order equivalence of distributions in optimal stopping."
 
 lean:
   version: "leanprover/lean4:v4.35.0"
