@@ -6,7 +6,7 @@
     }
   ],
   "title": "Consecutive comparisons characterize universally extremal American put schedules",
-  "description": "For n, T ≥ 2, consider a known schedule of T independent stock returns. Each draw is uniform on a sorted list of n positive real multipliers with mean one, allowing repeats. The holder observes the drawn values and may exercise from date zero through T. The schedule maximizes the American put price over all permutations for every positive spot and every deterministic positive nonincreasing discounted strike path exactly when each neighbouring pair passes the cross-product test. The same tests characterize universal minimality of the reverse. Lean proves 5 of 5 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "For n, T ≥ 2, consider a known schedule of T independent stock returns. Each draw is uniform on a sorted list of n positive real multipliers with mean one, allowing repeats. The holder observes the drawn values and may exercise from date zero through T. The schedule maximizes the American put price over all permutations for every positive spot and every deterministic positive nonincreasing discounted strike path exactly when each neighbouring pair passes the cross-product test. Equivalently, its reverse is universally minimal. Any failed test yields a contract with at most three strict strike drops and an explicit lower bound on the price gain from swapping the pair. For every ordering by nonincreasing variance, a universal maximum exists exactly when that ordering passes, as does a universal minimum. Each is then unique up to exchanging identical laws. Examples with three and four laws show that the test is not transitive. Lean proves 5 of 5 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -56,6 +56,11 @@
     },
     {
       "identifier": "10.2307/3213757",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/S002190020003148X",
       "relation": "references",
       "scheme": "doi"
     }
