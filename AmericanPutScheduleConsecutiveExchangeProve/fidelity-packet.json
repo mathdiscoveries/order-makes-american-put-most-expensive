@@ -1,0 +1,265 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+      "type": "{n T : ℕ} → (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → ((Fin T → Fin n) → Fin (T + 1)) → Prop",
+      "value": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (τ : (Fin T → Fin n) → Fin (T + 1)) =>\n  ∀ (ω ω' : Fin T → Fin n), (∀ (i : Fin T), ↑i < ↑(τ ω) → (L i).val (ω i) = (L i).val (ω' i)) → τ ω' = τ ω",
+      "value_typed": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (τ : (Fin T → Fin n) → Fin (T + 1)) =>\n  ∀ (ω ω' : Fin T → Fin n), (∀ (i : Fin T), (↑i : ℕ) < (↑(τ ω) : ℕ) → (L i).val (ω i) = (L i).val (ω' i)) → τ ω' = τ ω"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath",
+      "type": "ℕ → (ℕ → ℝ) → Prop",
+      "value": "fun (T : ℕ) (k : ℕ → ℝ) => (∀ t < T, k (t + 1) ≤ k t) ∧ 0 < k T"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+      "type": "{n T : ℕ} →\n  (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) →\n    (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → Prop",
+      "value": "fun {n T : ℕ} (L S : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (p : Equiv.Perm (Fin T)) (s : ℝ) (k : ℕ → ℝ),\n    0 < s →\n      AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath T k →\n        AmericanPutScheduleConsecutiveExchangeProve.price (L ∘ ⇑p) s k ≤\n          AmericanPutScheduleConsecutiveExchangeProve.price S s k",
+      "value_typed": "fun {n T : ℕ} (L S : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (p : Equiv.Perm (Fin T)) (s : ℝ) (k : ℕ → ℝ),\n    0 < s →\n      AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath T k →\n        AmericanPutScheduleConsecutiveExchangeProve.price (L ∘ (⇑p : Fin T → Fin T)) s k ≤\n          AmericanPutScheduleConsecutiveExchangeProve.price S s k"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+      "type": "{n T : ℕ} →\n  (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) →\n    (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → Prop",
+      "value": "fun {n T : ℕ} (L S : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (p : Equiv.Perm (Fin T)) (s : ℝ) (k : ℕ → ℝ),\n    0 < s →\n      AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath T k →\n        AmericanPutScheduleConsecutiveExchangeProve.price S s k ≤\n          AmericanPutScheduleConsecutiveExchangeProve.price (L ∘ ⇑p) s k",
+      "value_typed": "fun {n T : ℕ} (L S : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (p : Equiv.Perm (Fin T)) (s : ℝ) (k : ℕ → ℝ),\n    0 < s →\n      AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath T k →\n        AmericanPutScheduleConsecutiveExchangeProve.price S s k ≤\n          AmericanPutScheduleConsecutiveExchangeProve.price (L ∘ (⇑p : Fin T → Fin T)) s k"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "val",
+              "type": "Fin n → ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "mono",
+              "type": "Monotone val"
+            },
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "∀ (i : Fin n), 0 < val i"
+            },
+            {
+              "binder": "explicit",
+              "name": "sum_eq",
+              "type": "∑ i : Fin n, val i = ↑n",
+              "type_typed": "∑ i : Fin n, val i = (↑n : ℝ)"
+            }
+          ],
+          "name": "AmericanPutScheduleConsecutiveExchangeProve.Law.mk",
+          "type": "{n : ℕ} →\n  (val : Fin n → ℝ) →\n    Monotone val →\n      (∀ (i : Fin n), 0 < val i) → ∑ i : Fin n, val i = ↑n → AmericanPutScheduleConsecutiveExchangeProve.Law n"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "val",
+          "projection": "AmericanPutScheduleConsecutiveExchangeProve.Law.val",
+          "type": "Fin n → ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "mono",
+          "projection": "AmericanPutScheduleConsecutiveExchangeProve.Law.mono",
+          "type": "Monotone val"
+        },
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "AmericanPutScheduleConsecutiveExchangeProve.Law.pos",
+          "type": "∀ (i : Fin n), 0 < val i"
+        },
+        {
+          "binder": "explicit",
+          "name": "sum_eq",
+          "projection": "AmericanPutScheduleConsecutiveExchangeProve.Law.sum_eq",
+          "type": "∑ i : Fin n, val i = ↑n",
+          "type_typed": "∑ i : Fin n, val i = (↑n : ℝ)"
+        }
+      ],
+      "kind": "structure",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.Law",
+      "type": "ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "type": "{n : ℕ} → AmericanPutScheduleConsecutiveExchangeProve.Law n → ℝ",
+      "value": "fun {n : ℕ} (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) => ⨆ (i : Fin n), A.val i"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "type": "{n : ℕ} → AmericanPutScheduleConsecutiveExchangeProve.Law n → ℝ",
+      "value": "fun {n : ℕ} (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) => (∑ i : Fin n, (A.val i - 1) ^ 2) / ↑n",
+      "value_typed": "fun {n : ℕ} (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) => (∑ i : Fin n, (A.val i - 1) ^ 2) / (↑n : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+      "type": "{n T : ℕ} → (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → Prop",
+      "value": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (i : ℕ) (h : i + 1 < T), AmericanPutScheduleConsecutiveExchangeProve.Passes (L ⟨i, ⋯⟩) (L ⟨i + 1, h⟩)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "type": "{n : ℕ} → AmericanPutScheduleConsecutiveExchangeProve.Law n → AmericanPutScheduleConsecutiveExchangeProve.Law n → Prop",
+      "value": "fun {n : ℕ} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  ∀ (j m : ℕ),\n    1 ≤ j →\n      j < n →\n        1 ≤ m →\n          m ≤ j * (n - j) →\n            AmericanPutScheduleConsecutiveExchangeProve.topSum m\n                (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) ≤\n              AmericanPutScheduleConsecutiveExchangeProve.topSum m\n                (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.cross",
+      "type": "{n : ℕ} →\n  ℕ → AmericanPutScheduleConsecutiveExchangeProve.Law n → AmericanPutScheduleConsecutiveExchangeProve.Law n → Multiset ℝ",
+      "value": "fun {n : ℕ} (j : ℕ) (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  Multiset.map (fun (q : Fin n × Fin n) => A.val q.1 * B.val q.2) {q : Fin n × Fin n | ↑q.2 < j ∧ j ≤ ↑q.1}.val",
+      "value_typed": "fun {n : ℕ} (j : ℕ) (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) =>\n  Multiset.map (fun (q : Fin n × Fin n) => A.val q.1 * B.val q.2)\n    {q : Fin n × Fin n | (↑q.2 : ℕ) < j ∧ j ≤ (↑q.1 : ℕ)}.val"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "type": "{n T : ℕ} →\n  (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → ℝ → (ℕ → ℝ) → ((Fin T → Fin n) → Fin (T + 1)) → ℝ",
+      "value": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (k : ℕ → ℝ)\n    (τ : (Fin T → Fin n) → Fin (T + 1)) =>\n  (∑ ω : Fin T → Fin n, max (k ↑(τ ω) - AmericanPutScheduleConsecutiveExchangeProve.stock L s ω ↑(τ ω)) 0) / ↑n ^ T",
+      "value_typed": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (k : ℕ → ℝ)\n    (τ : (Fin T → Fin n) → Fin (T + 1)) =>\n  (∑ ω : Fin T → Fin n, max (k (↑(τ ω) : ℕ) - AmericanPutScheduleConsecutiveExchangeProve.stock L s ω (↑(τ ω) : ℕ)) 0) /\n    (↑n : ℝ) ^ T"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "type": "{n T : ℕ} → (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → ℝ → (ℕ → ℝ) → ℝ",
+      "value": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (k : ℕ → ℝ) =>\n  ⨆ (τ : { τ : (Fin T → Fin n) → Fin (T + 1) // AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L τ }),\n    AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k ↑τ",
+      "value_typed": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (k : ℕ → ℝ) =>\n  ⨆ (τ : { τ : (Fin T → Fin n) → Fin (T + 1) // AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L τ }),\n    AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k (↑τ : (Fin T → Fin n) → Fin (T + 1))"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.stock",
+      "type": "{n T : ℕ} → (Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) → ℝ → (Fin T → Fin n) → ℕ → ℝ",
+      "value": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (ω : Fin T → Fin n) (t : ℕ) =>\n  s * ∏ i : Fin T with ↑i < t, (L i).val (ω i)",
+      "value_typed": "fun {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (ω : Fin T → Fin n) (t : ℕ) =>\n  s * ∏ i : Fin T with (↑i : ℕ) < t, (L i).val (ω i)"
+    },
+    {
+      "kind": "def",
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+      "type": "ℕ → Multiset ℝ → ℝ",
+      "value": "fun (m : ℕ) (D : Multiset ℝ) => (List.take m (D.sort fun (x y : ℝ) => x ≥ y)).sum"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison",
+      "statement": "∀ {n T : ℕ}, 2 ≤ n → 2 ≤ T → ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), [AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L L, AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ Fin.rev), AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L].TFAE",
+      "statement_sha256": "f63359db1327fbe83d8293f83182ef494a2d150a6271e5ec3763a0ecdda66a0a"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Rat.cast : ℚ → ℝ"
+      ],
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "statement": "∀ {n : ℕ} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j m : ℕ), 1 ≤ j → j < n → 1 ≤ m → m ≤ j * (n - j) → AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) → 0 < (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ ∧ ∃ (k : ℕ → ℝ), AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath (U.length + W.length + 2) k ∧ {t ∈ Finset.range (U.length + W.length + 2) | k (t + 1) < k t}.card ≤ 3 ∧ (AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) - AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)) / ↑n ^ (U.length + 2) ≤ AmericanPutScheduleConsecutiveExchangeProve.price (U ++ B :: A :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k - AmericanPutScheduleConsecutiveExchangeProve.price (U ++ A :: B :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k ∧ ((∀ H ∈ A :: B :: (U ++ W), ∀ (i : Fin n), ∃ (q : ℚ), ↑q = H.val i) → (∃ (q : ℚ), ↑q = (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹) ∧ ∀ t ≤ U.length + W.length + 2, ∃ (q : ℚ), ↑q = k t)",
+      "statement_sha256": "00ce092406d840d3df1147d9ca1ec21b56b45503d1522b34d4692953fb92e47b",
+      "statement_typed": "∀ {n : ℕ} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j m : ℕ), 1 ≤ j → j < n → 1 ≤ m → m ≤ j * (n - j) → AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) → 0 < (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ ∧ ∃ (k : ℕ → ℝ), AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath (U.length + W.length + 2) k ∧ {t ∈ Finset.range (U.length + W.length + 2) | k (t + 1) < k t}.card ≤ 3 ∧ (AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) - AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)) / (↑n : ℝ) ^ (U.length + 2) ≤ AmericanPutScheduleConsecutiveExchangeProve.price (U ++ B :: A :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k - AmericanPutScheduleConsecutiveExchangeProve.price (U ++ A :: B :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k ∧ ((∀ H ∈ A :: B :: (U ++ W), ∀ (i : Fin n), ∃ (q : ℚ), (↑q : ℝ) = H.val i) → (∃ (q : ℚ), (↑q : ℝ) = (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹) ∧ ∀ t ≤ U.length + W.length + 2, ∃ (q : ℚ), (↑q : ℝ) = k t)"
+    },
+    {
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+      "statement": "∃ (D : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (E : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (F : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (G : AmericanPutScheduleConsecutiveExchangeProve.Law 5), D.val = ![5 / 58, 40 / 58, 40 / 58, 40 / 58, 165 / 58] ∧ E.val = ![15 / 58, 35 / 58, 40 / 58, 65 / 58, 135 / 58] ∧ F.val = ![20 / 58, 30 / 58, 55 / 58, 80 / 58, 105 / 58] ∧ G.val = ![25 / 58, 25 / 58, 70 / 58, 85 / 58, 85 / 58] ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes D E ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes E F ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes F G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes D F ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes D G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes E G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes E D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes F E ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G F ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes F D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G E",
+      "statement_sha256": "3877fca7a84c5fbf34359e0dee1b0cc8b399c59193361b19e3789bd9b38d2b72"
+    },
+    {
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+      "statement": "∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (B : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (C : AmericanPutScheduleConsecutiveExchangeProve.Law 5), A.val = ![19 / 30, 28 / 30, 31 / 30, 31 / 30, 41 / 30] ∧ B.val = ![25 / 30, 26 / 30, 29 / 30, 32 / 30, 38 / 30] ∧ C.val = ![26 / 30, 27 / 30, 27 / 30, 35 / 30, 35 / 30] ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes A B ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes B C ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes A C ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes B A ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes C B ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes C A",
+      "statement_sha256": "2a74b6d92f509cf18cf43645c49d8a5ea121119887cf26acfc53f0830a2644a6"
+    },
+    {
+      "name": "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion",
+      "statement": "∀ {n T : ℕ}, 2 ≤ n → 2 ≤ T → ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), (∃ (q : Equiv.Perm (Fin T)), Antitone fun (i : Fin T) => (L (q i)).variance) ∧ ∀ (q : Equiv.Perm (Fin T)), (Antitone fun (i : Fin T) => (L (q i)).variance) → ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ ⇑p)) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q)) ∧ ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ ⇑p)) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q)) ∧ (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q) → (∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ ⇑p) ↔ L ∘ ⇑p = L ∘ ⇑q) ∧ ∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ ⇑p) ↔ L ∘ ⇑p = L ∘ ⇑q ∘ Fin.rev)",
+      "statement_sha256": "81a4d575a07b7f71e33c6cc588608b53a9140126b4cb1b98b118077b5a1b6f0a",
+      "statement_typed": "∀ {n T : ℕ}, 2 ≤ n → 2 ≤ T → ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), (∃ (q : Equiv.Perm (Fin T)), Antitone fun (i : Fin T) => (L ((q : Fin T → Fin T) i)).variance) ∧ ∀ (q : Equiv.Perm (Fin T)), (Antitone fun (i : Fin T) => (L ((q : Fin T → Fin T) i)).variance) → ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ (⇑p : Fin T → Fin T))) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ (⇑q : Fin T → Fin T))) ∧ ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ (⇑p : Fin T → Fin T))) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ (⇑q : Fin T → Fin T))) ∧ (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ (⇑q : Fin T → Fin T)) → (∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ (⇑p : Fin T → Fin T)) ↔ L ∘ (⇑p : Fin T → Fin T) = L ∘ (⇑q : Fin T → Fin T)) ∧ ∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ (⇑p : Fin T → Fin T)) ↔ L ∘ (⇑p : Fin T → Fin T) = L ∘ (⇑q : Fin T → Fin T) ∘ Fin.rev)"
+    }
+  ]
+}

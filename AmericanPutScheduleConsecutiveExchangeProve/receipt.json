@@ -1,0 +1,2285 @@
+{
+  "status": "PASS",
+  "verify_file": "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean",
+  "declarations_verified": 210,
+  "axioms_stdout_sha256": "edfcec0dca041a6834a0ca604f094c989e789261b6aec0d29c6d750a6fbc5dec",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "details": [
+        "iSup"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 122,
+      "kind": "division_operator",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "snippet": "(∑ i, (A.val i - 1) ^ 2) / (n : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 122,
+      "kind": "nat_truncating_sub",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "snippet": "(∑ i, (A.val i - 1) ^ 2) / (n : ℝ)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 95,
+      "kind": "nat_truncating_sub",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "snippet": "∀ j m : ℕ, 1 ≤ j → j < n → 1 ≤ m → m ≤ j * (n - j) →",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "division_operator",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "snippet": "(∑ ω : Fin T → Fin n, max (k (τ ω).val - stock L s ω (τ ω).val) 0) / (n : ℝ) ^ T",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "nat_truncating_sub",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "snippet": "(∑ ω : Fin T → Fin n, max (k (τ ω).val - stock L s ω (τ ω).val) 0) / (n : ℝ) ^ T",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 152,
+      "kind": "division_operator",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "snippet": "(topSum m (cross j B A) - topSum m (cross j A B)) / (n : ℝ) ^ (U.length + 2) ≤",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real",
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "nat_truncating_sub",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "snippet": "(hj : 1 ≤ j) (hjn : j < n) (hm : 1 ≤ m) (hmj : m ≤ j * (n - j))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 202,
+      "kind": "division_operator",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+      "snippet": "D.val = ![5 / 58, 40 / 58, 40 / 58, 40 / 58, 165 / 58] ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "junk_value_api",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "details": [
+        "iSup"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "division_operator",
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+      "snippet": "A.val = ![19 / 30, 28 / 30, 31 / 30, 31 / 30, 41 / 30] ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "AmericanPutScheduleConsecutiveExchangeProve.AC_deficit": "Eq   (instHSub.hSub     (AmericanPutScheduleConsecutiveExchangeProve.topSum 4       (AmericanPutScheduleConsecutiveExchangeProve.cross 3 AmericanPutScheduleConsecutiveExchangeProve.lawC         AmericanPutScheduleConsecutiveExchangeProve.lawA))     (AmericanPutScheduleConsecutiveExchangeProve.topSum 4       (AmericanPutScheduleConsecutiveExchangeProve.cross 3 AmericanPutScheduleConsecutiveExchangeProve.lawA         AmericanPutScheduleConsecutiveExchangeProve.lawC)))   (13 / 900)",
+      "AmericanPutScheduleConsecutiveExchangeProve.AC_drops": "And   (Eq     (AmericanPutScheduleConsecutiveExchangeProve.rows AmericanPutScheduleConsecutiveExchangeProve.lawA       AmericanPutScheduleConsecutiveExchangeProve.lawC (AmericanPutScheduleConsecutiveExchangeProve.cut (837 / 900)) 1       2)     (496 / 4500))   (Eq     (AmericanPutScheduleConsecutiveExchangeProve.pairAvg AmericanPutScheduleConsecutiveExchangeProve.lawA       AmericanPutScheduleConsecutiveExchangeProve.lawC (837 / 900) (496 / 4500) 1)     (1469 / 22500))",
+      "AmericanPutScheduleConsecutiveExchangeProve.AC_products": "And   (Eq     (AmericanPutScheduleConsecutiveExchangeProve.products AmericanPutScheduleConsecutiveExchangeProve.rowA       AmericanPutScheduleConsecutiveExchangeProve.rowC 3)     (List.cons 1107 (List.cons 1107 (List.cons 1066 (List.cons 837 (List.cons 837 (List.cons 806 List.nil)))))))   (Eq     (AmericanPutScheduleConsecutiveExchangeProve.products AmericanPutScheduleConsecutiveExchangeProve.rowC       AmericanPutScheduleConsecutiveExchangeProve.rowA 3)     (List.cons 1085 (List.cons 1085 (List.cons 980 (List.cons 980 (List.cons 665 (List.cons 665 List.nil)))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.Above.shift": "∀ {n : Nat} {u v : Fin n → Real},   AmericanPutScheduleConsecutiveExchangeProve.Above u v →     Monotone u →       ∀ (d : Real),         AmericanPutScheduleConsecutiveExchangeProve.Above           (fun i => AmericanPutScheduleConsecutiveExchangeProve.cut d (u i)) fun i =>           AmericanPutScheduleConsecutiveExchangeProve.cut d (v i)",
+      "AmericanPutScheduleConsecutiveExchangeProve.RatVal.add": "∀ {x y : Real},   AmericanPutScheduleConsecutiveExchangeProve.RatVal x →     AmericanPutScheduleConsecutiveExchangeProve.RatVal y →       AmericanPutScheduleConsecutiveExchangeProve.RatVal (instHAdd.hAdd x y)",
+      "AmericanPutScheduleConsecutiveExchangeProve.RatVal.mul": "∀ {x y : Real},   AmericanPutScheduleConsecutiveExchangeProve.RatVal x →     AmericanPutScheduleConsecutiveExchangeProve.RatVal y →       AmericanPutScheduleConsecutiveExchangeProve.RatVal (instHMul.hMul x y)",
+      "AmericanPutScheduleConsecutiveExchangeProve.RatVal.one": "AmericanPutScheduleConsecutiveExchangeProve.RatVal 1",
+      "AmericanPutScheduleConsecutiveExchangeProve.RatVal.shift": "∀ {d x : Real},   AmericanPutScheduleConsecutiveExchangeProve.RatVal d →     AmericanPutScheduleConsecutiveExchangeProve.RatVal x →       AmericanPutScheduleConsecutiveExchangeProve.RatVal (AmericanPutScheduleConsecutiveExchangeProve.cut d x)",
+      "AmericanPutScheduleConsecutiveExchangeProve.above_of_pass": "∀ {n : Nat},   Real.instLT.lt 0 n.cast →     ∀ {A B : AmericanPutScheduleConsecutiveExchangeProve.Law n},       AmericanPutScheduleConsecutiveExchangeProve.Passes A B →         AmericanPutScheduleConsecutiveExchangeProve.Above B.val A.val",
+      "AmericanPutScheduleConsecutiveExchangeProve.avg_list": "∀ {n : Nat} (l : List Real) (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) (f : Real → Real) (x : Real),   Eq (List.map (fun a => AmericanPutScheduleConsecutiveExchangeProve.avg A f (instHMul.hMul x a)) l).sum     (instHDiv.hDiv       (Finset.univ.sum fun i => (List.map (fun a => f (instHMul.hMul (instHMul.hMul x (A.val i)) a)) l).sum) n.cast)",
+      "AmericanPutScheduleConsecutiveExchangeProve.avg_mono": "∀ {n : Nat} (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) {f : Real → Real},   Monotone f → Monotone (AmericanPutScheduleConsecutiveExchangeProve.avg A f)",
+      "AmericanPutScheduleConsecutiveExchangeProve.cancel_square": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j : Nat) (f : Real → Real) (x : Real),   Eq     (instHSub.hSub       ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i =>         AmericanPutScheduleConsecutiveExchangeProve.rows A B f x i)       ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i =>         AmericanPutScheduleConsecutiveExchangeProve.rows B A f x i))     (instHDiv.hDiv       (instHSub.hSub         (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)           fun a => f (instHMul.hMul x a))         (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)           fun a => f (instHMul.hMul x a)))       n.cast)",
+      "AmericanPutScheduleConsecutiveExchangeProve.cash": "∀ {N d : Nat},   instLTNat.lt 0 d →     instLTNat.lt 0 N →       ∀ (a t x : Nat),         Eq           (Real.instMax.max             (instHSub.hSub (instHDiv.hDiv a.cast N.cast)               (instHDiv.hDiv x.cast (instHMul.hMul N.cast (instHPow.hPow d.cast t))))             0)           (instHDiv.hDiv (instHSub.hSub (instHMul.hMul a (instHPow.hPow d t)) x).cast             (instHMul.hMul N.cast (instHPow.hPow d.cast t)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.chain_rigid": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),       AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L →         ∀ {i j : Nat} (hij : instLENat.le i j) (hj : instLTNat.lt j T),           have A := L ⟨i, ⋯⟩;           have B := L ⟨j, hj⟩;           And (Real.instLE.le B.variance A.variance) (Eq B.variance A.variance → Eq B A)",
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "∀ {n T : Nat},   instLENat.le 2 n →     instLENat.le 2 T →       ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),         (List.cons (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L L)             (List.cons (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (Function.comp L Fin.rev))               (List.cons (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L) List.nil))).TFAE",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross_card": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j : Nat),   instLTNat.lt j n →     Eq (AmericanPutScheduleConsecutiveExchangeProve.cross j A B).card (instHMul.hMul j (instHSub.hSub n j))",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross_z": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   AmericanPutScheduleConsecutiveExchangeProve.Passes A B →     ∀ (j : Nat) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real) (t : Nat) (x : Real),       Real.instLT.lt 0 x →         Real.instLE.le           (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)             fun a => AmericanPutScheduleConsecutiveExchangeProve.z k W t (instHMul.hMul x a))           (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)             fun a => AmericanPutScheduleConsecutiveExchangeProve.z k W t (instHMul.hMul x a))",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross_zero": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   Eq (AmericanPutScheduleConsecutiveExchangeProve.cross 0 A B) 0",
+      "AmericanPutScheduleConsecutiveExchangeProve.cut_at": "∀ {n : Nat} (u : Fin n → Real) (d : Real) {j b : Nat},   instLENat.le j b →     (∀ (i : Fin n), instLENat.le j i.val → instLTNat.lt i.val b → Real.instLE.le (u i) d) →       (∀ (i : Fin n), instLENat.le b i.val → Real.instLE.le d (u i)) →         Eq           ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i =>             AmericanPutScheduleConsecutiveExchangeProve.cut d (u i))           ((AmericanPutScheduleConsecutiveExchangeProve.hi n b).sum fun i => instHSub.hSub (u i) d)",
+      "AmericanPutScheduleConsecutiveExchangeProve.cut_bound": "∀ {n : Nat} (u : Fin n → Real) (d : Real) {j b : Nat},   instLENat.le j b →     Real.instLE.le ((AmericanPutScheduleConsecutiveExchangeProve.hi n b).sum fun i => instHSub.hSub (u i) d)       ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i =>         AmericanPutScheduleConsecutiveExchangeProve.cut d (u i))",
+      "AmericanPutScheduleConsecutiveExchangeProve.cut_mono": "∀ (d : Real), Monotone (AmericanPutScheduleConsecutiveExchangeProve.cut d)",
+      "AmericanPutScheduleConsecutiveExchangeProve.descend_eq": "∀ (l : List Nat),   Eq (AmericanPutScheduleConsecutiveExchangeProve.descend l) (List.insertionSort (fun x1 x2 => GE.ge x1 x2) l)",
+      "AmericanPutScheduleConsecutiveExchangeProve.distinct4": "(List.map     (fun l =>       AmericanPutScheduleConsecutiveExchangeProve.price         (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law l).get 1         (AmericanPutScheduleConsecutiveExchangeProve.strikes 12194500           AmericanPutScheduleConsecutiveExchangeProve.fourK))     AmericanPutScheduleConsecutiveExchangeProve.orders4).Nodup",
+      "AmericanPutScheduleConsecutiveExchangeProve.exchange": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   AmericanPutScheduleConsecutiveExchangeProve.Passes A B →     ∀ (U V W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real) (t : Nat) (x : Real),       Real.instLT.lt 0 x →         Real.instLE.le           (AmericanPutScheduleConsecutiveExchangeProve.z k             (instHAppendOfAppend.hAppend U (List.cons B (instHAppendOfAppend.hAppend V (List.cons A W)))) t x)           (AmericanPutScheduleConsecutiveExchangeProve.z k             (instHAppendOfAppend.hAppend U (List.cons A (instHAppendOfAppend.hAppend V (List.cons B W)))) t x)",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n)   (U W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j m : Nat),   instLENat.le 1 j →     instLTNat.lt j n →       instLENat.le 1 m →         instLENat.le m (instHMul.hMul j (instHSub.hSub n j)) →           Real.instLT.lt               (AmericanPutScheduleConsecutiveExchangeProve.topSum m                 (AmericanPutScheduleConsecutiveExchangeProve.cross j A B))               (AmericanPutScheduleConsecutiveExchangeProve.topSum m                 (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)) →             And               (Real.instLT.lt 0                 (Real.instInv.inv (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod))               (Exists fun k =>                 And                   (AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath                     (instHAdd.hAdd (instHAdd.hAdd U.length W.length) 2) k)                   (And                     (instLENat.le                       (Finset.filter (fun t => Real.instLT.lt (k (instHAdd.hAdd t 1)) (k t))                           (Finset.range (instHAdd.hAdd (instHAdd.hAdd U.length W.length) 2))).card                       3)                     (And                       (Real.instLE.le                         (instHDiv.hDiv                           (instHSub.hSub                             (AmericanPutScheduleConsecutiveExchangeProve.topSum m                               (AmericanPutScheduleConsecutiveExchangeProve.cross j B A))                             (AmericanPutScheduleConsecutiveExchangeProve.topSum m                               (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)))                           (instHPow.hPow n.cast (instHAdd.hAdd U.length 2)))                         (instHSub.hSub                           (AmericanPutScheduleConsecutiveExchangeProve.price                             (instHAppendOfAppend.hAppend U (List.cons B (List.cons A W))).get                             (Real.instInv.inv                               (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod)                             k)                           (AmericanPutScheduleConsecutiveExchangeProve.price                             (instHAppendOfAppend.hAppend U (List.cons A (List.cons B W))).get                             (Real.instInv.inv                               (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod)                             k)))                       ((∀ (H : AmericanPutScheduleConsecutiveExchangeProve.Law n),                           List.instMembership.mem (List.cons A (List.cons B (instHAppendOfAppend.hAppend U W))) H →                             ∀ (i : Fin n), Exists fun q => Eq q.cast (H.val i)) →                         And                           (Exists fun q =>                             Eq q.cast                               (Real.instInv.inv                                 (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod))                           (∀ (t : Nat),                             instLENat.le t (instHAdd.hAdd (instHAdd.hAdd U.length W.length) 2) →                               Exists fun q => Eq q.cast (k t))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.five_cast": "∀ (f : Fin 5 → Nat), Eq (AmericanPutScheduleConsecutiveExchangeProve.five f).cast (Finset.univ.sum fun i => (f i).cast)",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "Exists fun D =>   Exists fun E =>     Exists fun F =>       Exists fun G =>         And           (Eq D.val             (Matrix.vecCons (5 / 58)               (Matrix.vecCons (40 / 58)                 (Matrix.vecCons (40 / 58) (Matrix.vecCons (40 / 58) (Matrix.vecCons (165 / 58) Matrix.vecEmpty))))))           (And             (Eq E.val               (Matrix.vecCons (15 / 58)                 (Matrix.vecCons (35 / 58)                   (Matrix.vecCons (40 / 58) (Matrix.vecCons (65 / 58) (Matrix.vecCons (135 / 58) Matrix.vecEmpty))))))             (And               (Eq F.val                 (Matrix.vecCons (20 / 58)                   (Matrix.vecCons (30 / 58)                     (Matrix.vecCons (55 / 58) (Matrix.vecCons (80 / 58) (Matrix.vecCons (105 / 58) Matrix.vecEmpty))))))               (And                 (Eq G.val                   (Matrix.vecCons (25 / 58)                     (Matrix.vecCons (25 / 58)                       (Matrix.vecCons (70 / 58)                         (Matrix.vecCons (85 / 58) (Matrix.vecCons (85 / 58) Matrix.vecEmpty))))))                 (And (AmericanPutScheduleConsecutiveExchangeProve.Passes D E)                   (And (AmericanPutScheduleConsecutiveExchangeProve.Passes E F)                     (And (AmericanPutScheduleConsecutiveExchangeProve.Passes F G)                       (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes D F))                         (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes D G))                           (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes E G))                             (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes E D))                               (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes F E))                                 (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes G F))                                   (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes F D))                                     (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes G D))                                       (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes G E))))))))))))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.full_rank": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j : Nat),   instLTNat.lt j n →     Eq       (AmericanPutScheduleConsecutiveExchangeProve.topSum (instHMul.hMul j (instHSub.hSub n j))         (AmericanPutScheduleConsecutiveExchangeProve.cross j A B))       (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) id)",
+      "AmericanPutScheduleConsecutiveExchangeProve.hi_end": "∀ {n j : Nat},   instLENat.le n j → Eq (AmericanPutScheduleConsecutiveExchangeProve.hi n j) Finset.instEmptyCollection.emptyCollection",
+      "AmericanPutScheduleConsecutiveExchangeProve.hi_zero": "∀ {n : Nat}, Eq (AmericanPutScheduleConsecutiveExchangeProve.hi n 0) Finset.univ",
+      "AmericanPutScheduleConsecutiveExchangeProve.hinge_eq": "∀ (l : List Real) (f : Real → Real) (d : Real),   List.Pairwise (fun x1 x2 => GE.ge x1 x2) l →     Monotone f →       Exists fun m =>         And (instLENat.le m l.length)           (Eq (List.map (fun x => AmericanPutScheduleConsecutiveExchangeProve.cut d (f x)) l).sum             (instHSub.hSub (List.map f (List.take m l)).sum (instHMul.hMul m.cast d)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.hinge_lower": "∀ (l : List Real) (f : Real → Real) (d : Real) (m : Nat),   instLENat.le m l.length →     Real.instLE.le (instHSub.hSub (List.map f (List.take m l)).sum (instHMul.hMul m.cast d))       (List.map (fun x => AmericanPutScheduleConsecutiveExchangeProve.cut d (f x)) l).sum",
+      "AmericanPutScheduleConsecutiveExchangeProve.hinge_rank": "∀ (l : List Real),   List.Pairwise (fun x1 x2 => GE.ge x1 x2) l →     ∀ (m : Nat),       instLENat.le 1 m →         instLENat.le m l.length →           Exists fun d =>             And (List.instMembership.mem l d)               (Eq (List.map (AmericanPutScheduleConsecutiveExchangeProve.cut d) l).sum                 (instHSub.hSub (List.take m l).sum (instHMul.hMul m.cast d)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.interior_ties": "And   (AmericanPutScheduleConsecutiveExchangeProve.tie 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK     AmericanPutScheduleConsecutiveExchangeProve.eB (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil)     1)   (And     (AmericanPutScheduleConsecutiveExchangeProve.tie 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK       AmericanPutScheduleConsecutiveExchangeProve.eC List.nil 2)     (And       (AmericanPutScheduleConsecutiveExchangeProve.tie 12194500 AmericanPutScheduleConsecutiveExchangeProve.fourK         AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))         1)       (And         (AmericanPutScheduleConsecutiveExchangeProve.tie 12194500 AmericanPutScheduleConsecutiveExchangeProve.fourK           AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil) 2)         (AmericanPutScheduleConsecutiveExchangeProve.tie 12194500 AmericanPutScheduleConsecutiveExchangeProve.fourK           AmericanPutScheduleConsecutiveExchangeProve.eG List.nil 3))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.late_bounds": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) {K : Real},   Real.instLT.lt 0 K →     And (Real.instLT.lt 0 (AmericanPutScheduleConsecutiveExchangeProve.late hn W K))       (Real.instLT.lt (AmericanPutScheduleConsecutiveExchangeProve.late hn W K) K)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lex_smaller": "∀ {T : Nat} (p q : Fin T → Fin T) (a : Fin T),   instLTFin.lt (p a) (q a) →     (∀ (i : Fin T), instLTFin.lt i a → Eq (p i) (q i)) → List.instLT.lt (List.ofFn p) (List.ofFn q)",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginAB": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowA   AmericanPutScheduleConsecutiveExchangeProve.rowB 2",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginAC": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowA   AmericanPutScheduleConsecutiveExchangeProve.rowC (-13)",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginBC": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowB   AmericanPutScheduleConsecutiveExchangeProve.rowC 0",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginDE": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowD   AmericanPutScheduleConsecutiveExchangeProve.rowE 50",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginDF": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowD   AmericanPutScheduleConsecutiveExchangeProve.rowF (-150)",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginDG": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowD   AmericanPutScheduleConsecutiveExchangeProve.rowG (-350)",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginEF": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowE   AmericanPutScheduleConsecutiveExchangeProve.rowF 0",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginEG": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowE   AmericanPutScheduleConsecutiveExchangeProve.rowG (-25)",
+      "AmericanPutScheduleConsecutiveExchangeProve.marginFG": "AmericanPutScheduleConsecutiveExchangeProve.margin AmericanPutScheduleConsecutiveExchangeProve.rowF   AmericanPutScheduleConsecutiveExchangeProve.rowG 0",
+      "AmericanPutScheduleConsecutiveExchangeProve.max_of_pass": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),       AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L →         AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L L",
+      "AmericanPutScheduleConsecutiveExchangeProve.max_prod": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (U : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)),       And (Real.instLT.lt 0 (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod)         ((∀ (A : AmericanPutScheduleConsecutiveExchangeProve.Law n),             List.instMembership.mem U A → ∀ (i : Fin n), AmericanPutScheduleConsecutiveExchangeProve.RatVal (A.val i)) →           AmericanPutScheduleConsecutiveExchangeProve.RatVal             (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod)",
+      "AmericanPutScheduleConsecutiveExchangeProve.max_relabel": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (p : Equiv.Perm (Fin T)),       Iff (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (Function.comp L (EquivLike.toFunLike.coe p)))         (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (Function.comp L (EquivLike.toFunLike.coe p)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.middle": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   AmericanPutScheduleConsecutiveExchangeProve.Passes A B →     ∀ (V W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real) (t : Nat) (x : Real),       Real.instLT.lt 0 x →         AmericanPutScheduleConsecutiveExchangeProve.Above           (fun i =>             AmericanPutScheduleConsecutiveExchangeProve.z k (instHAppendOfAppend.hAppend V (List.cons A W)) t               (instHMul.hMul x (B.val i)))           fun i =>           AmericanPutScheduleConsecutiveExchangeProve.z k (instHAppendOfAppend.hAppend V (List.cons B W)) t             (instHMul.hMul x (A.val i))",
+      "AmericanPutScheduleConsecutiveExchangeProve.min_of_pass": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),       AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L →         AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (Function.comp L Fin.rev)",
+      "AmericanPutScheduleConsecutiveExchangeProve.min_relabel": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (p : Equiv.Perm (Fin T)),       Iff (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (Function.comp L (EquivLike.toFunLike.coe p)))         (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass           (Function.comp L (Function.comp (EquivLike.toFunLike.coe p) Fin.rev)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.must_pass": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),       Or (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L L)           (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (Function.comp L Fin.rev)) →         AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L",
+      "AmericanPutScheduleConsecutiveExchangeProve.numABC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil)))     0 1125)   639596250",
+      "AmericanPutScheduleConsecutiveExchangeProve.numAC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.pairK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil))     0 22500)   53415000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numACB": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB List.nil)))     0 1125)   635906250",
+      "AmericanPutScheduleConsecutiveExchangeProve.numBAC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil)))     0 1125)   627896250",
+      "AmericanPutScheduleConsecutiveExchangeProve.numBCA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil)))     0 1125)   608028750",
+      "AmericanPutScheduleConsecutiveExchangeProve.numCA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.pairK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil))     0 22500)   53707500",
+      "AmericanPutScheduleConsecutiveExchangeProve.numCAB": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB List.nil)))     0 1125)   618907500",
+      "AmericanPutScheduleConsecutiveExchangeProve.numCBA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.tripleK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil)))     0 1125)   598657500",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDEFG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   80306815387429000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDEGF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   80265001934658000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDFEG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   79825478961229000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDFGE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   79526024356144000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDGEF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   79675012513458000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numDGFE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   79479209768200000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEDFG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   76699181898316000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEDGF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   76670409121900000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEFDG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   75030839671036000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEFGD": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   73657595831995000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEGDF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   74659645334620000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numEGFD": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   73377387513592000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFDEG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   73153192972487000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFDGE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   72486337057044000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFEDG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))     0 12194500)   72320540805767000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFEGD": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   70312150531578000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFGDE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   70441489276429000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numFGED": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   69801188494410000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGDEF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   71927941341556000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGDFE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   71067101563697000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGEDF": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF List.nil))))     0 12194500)   71464597022102000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGEFD": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   69598511026610000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGFDE": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE List.nil))))     0 12194500)   69831061629339000",
+      "AmericanPutScheduleConsecutiveExchangeProve.numGFED": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.units AmericanPutScheduleConsecutiveExchangeProve.fourK     (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG       (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))     0 12194500)   69166938476957000",
+      "AmericanPutScheduleConsecutiveExchangeProve.optimal": "∀ {n T : Nat} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : Real) (k : Nat → Real),   Exists fun τ =>     Eq (AmericanPutScheduleConsecutiveExchangeProve.price L s k)       (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k τ.val)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pair_gap": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j : Nat) (hj : instLENat.le 1 j)   (hjn : instLTNat.lt j n) (K δ : Real),   Real.instLE.le δ       (instHSub.hSub         (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)           (AmericanPutScheduleConsecutiveExchangeProve.cut K))         (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)           (AmericanPutScheduleConsecutiveExchangeProve.cut K))) →     have d :=       AmericanPutScheduleConsecutiveExchangeProve.rows A B (AmericanPutScheduleConsecutiveExchangeProve.cut K) 1         ⟨instHSub.hSub j 1, ⋯⟩;     Real.instLE.le (instHDiv.hDiv δ (instHPow.hPow n.cast 2))       (instHSub.hSub (AmericanPutScheduleConsecutiveExchangeProve.pairAvg B A K d 1)         (AmericanPutScheduleConsecutiveExchangeProve.pairAvg A B K d 1))",
+      "AmericanPutScheduleConsecutiveExchangeProve.pair_value": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n)   (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (u : Nat) {K : Real},   Real.instLT.lt 0 K →     ∀ (d H : Real),       Eq         (AmericanPutScheduleConsecutiveExchangeProve.z           (AmericanPutScheduleConsecutiveExchangeProve.path u K d H             (AmericanPutScheduleConsecutiveExchangeProve.late hn W K))           (List.cons A (List.cons B W)) u 1)         (AmericanPutScheduleConsecutiveExchangeProve.cut H           (AmericanPutScheduleConsecutiveExchangeProve.pairAvg A B K d 1))",
+      "AmericanPutScheduleConsecutiveExchangeProve.passes_iff": "∀ {A B : AmericanPutScheduleConsecutiveExchangeProve.Law 5} {a b : AmericanPutScheduleConsecutiveExchangeProve.Row}   {d : Nat},   instLTNat.lt 0 d →     (∀ (i : Fin 5), Eq (A.val i) (instHDiv.hDiv (a i).cast d.cast)) →       (∀ (i : Fin 5), Eq (B.val i) (instHDiv.hDiv (b i).cast d.cast)) →         Iff (AmericanPutScheduleConsecutiveExchangeProve.Passes A B)           (AmericanPutScheduleConsecutiveExchangeProve.tests a b)",
+      "AmericanPutScheduleConsecutiveExchangeProve.path_valid": "∀ (u w : Nat) {K d H ε : Real},   Real.instLT.lt 0 ε →     Real.instLE.le ε K →       Real.instLE.le 0 d →         Real.instLE.le 0 H →           And             (AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath (instHAdd.hAdd (instHAdd.hAdd u w) 2)               (AmericanPutScheduleConsecutiveExchangeProve.path u K d H ε))             (instLENat.le               (Finset.filter                   (fun t =>                     Real.instLT.lt (AmericanPutScheduleConsecutiveExchangeProve.path u K d H ε (instHAdd.hAdd t 1))                       (AmericanPutScheduleConsecutiveExchangeProve.path u K d H ε t))                   (Finset.range (instHAdd.hAdd (instHAdd.hAdd u w) 2))).card               3)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pay_later": "∀ {n T : Nat} (L : Fin (instHAdd.hAdd T 1) → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : Real)   (k : Nat → Real) (τ : (Fin (instHAdd.hAdd T 1) → Fin n) → Fin (instHAdd.hAdd T 2))   (σ : Fin n → (Fin T → Fin n) → Fin (instHAdd.hAdd T 1)),   (∀ (i : Fin n) (ω : Fin T → Fin n), Eq (τ (AmericanPutScheduleConsecutiveExchangeProve.branch i ω)) (σ i ω).succ) →     Eq (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k τ)       (instHDiv.hDiv         (Finset.univ.sum fun i =>           AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff (Fin.tail L) (instHMul.hMul s ((L 0).val i))             (fun t => k (instHAdd.hAdd t 1)) (σ i))         n.cast)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pay_le": "∀ {n T : Nat} {L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n} (s : Real) (k : Nat → Real)   (τ : AmericanPutScheduleConsecutiveExchangeProve.Rule L),   Real.instLE.le (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k τ.val)     (AmericanPutScheduleConsecutiveExchangeProve.price L s k)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pay_now": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : Real) (k : Nat → Real),       Eq (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k fun x => 0)         (Real.instMax.max (instHSub.hSub (k 0) s) 0)",
+      "AmericanPutScheduleConsecutiveExchangeProve.prefix_gap": "∀ {n : Nat},   Real.instLT.lt 0 n.cast →     ∀ (U V W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real) (t : Nat),       (∀ (i : Nat), instLENat.le t i → instLTNat.lt i (instHAdd.hAdd t U.length) → Eq (k (instHAdd.hAdd i 1)) (k i)) →         ∀ (x : Real),           Real.instLT.lt 0 x →             Eq (instHMul.hMul x (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod) 1 →               ∀ (δ : Real),                 Eq (AmericanPutScheduleConsecutiveExchangeProve.z k V (instHAdd.hAdd t U.length) 1) 0 →                   Real.instLE.le δ (AmericanPutScheduleConsecutiveExchangeProve.z k W (instHAdd.hAdd t U.length) 1) →                     And (Eq (AmericanPutScheduleConsecutiveExchangeProve.z k (instHAppendOfAppend.hAppend U V) t x) 0)                       (Real.instLE.le (instHDiv.hDiv δ (instHPow.hPow n.cast U.length))                         (AmericanPutScheduleConsecutiveExchangeProve.z k (instHAppendOfAppend.hAppend U W) t x))",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceABC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (6317 / 37500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceAC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 22500 AmericanPutScheduleConsecutiveExchangeProve.pairK))   (1187 / 11250)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceACB": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (2261 / 13500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceBAC": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (55813 / 337500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceBCA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (54047 / 337500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceCA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 22500 AmericanPutScheduleConsecutiveExchangeProve.pairK))   (2387 / 22500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceCAB": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (9169 / 56250)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceCBA": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eB             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil)))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 1125 AmericanPutScheduleConsecutiveExchangeProve.tripleK))   (8869 / 56250)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceDEFG": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF               (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG List.nil))))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 12194500 AmericanPutScheduleConsecutiveExchangeProve.fourK))   (3292747361 / 3536405000)",
+      "AmericanPutScheduleConsecutiveExchangeProve.priceGFED": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law         (List.cons AmericanPutScheduleConsecutiveExchangeProve.eG           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eF             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eE               (List.cons AmericanPutScheduleConsecutiveExchangeProve.eD List.nil))))).get     1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 12194500 AmericanPutScheduleConsecutiveExchangeProve.fourK))   (2835989113 / 3536405000)",
+      "AmericanPutScheduleConsecutiveExchangeProve.price_list": "∀ {n : Nat},   Real.instLT.lt 0 n.cast →     ∀ (k : Nat → Real) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (s : Real),       Eq (AmericanPutScheduleConsecutiveExchangeProve.price W.get s k)         (instHAdd.hAdd (instHSub.hSub (k 0) s) (AmericanPutScheduleConsecutiveExchangeProve.z k W 0 s))",
+      "AmericanPutScheduleConsecutiveExchangeProve.price_step": "∀ {n T : Nat} (L : Fin (instHAdd.hAdd T 1) → AmericanPutScheduleConsecutiveExchangeProve.Law n),   Real.instLT.lt 0 n.cast →     ∀ (s : Real) (k : Nat → Real),       Eq (AmericanPutScheduleConsecutiveExchangeProve.price L s k)         (Real.instMax.max (Real.instMax.max (instHSub.hSub (k 0) s) 0)           (instHDiv.hDiv             (Finset.univ.sum fun i =>               AmericanPutScheduleConsecutiveExchangeProve.price (Fin.tail L) (instHMul.hMul s ((L 0).val i)) fun t =>                 k (instHAdd.hAdd t 1))             n.cast))",
+      "AmericanPutScheduleConsecutiveExchangeProve.price_units": "∀ {N d : Nat},   instLTNat.lt 0 d →     instLTNat.lt 0 N →       ∀ (k : Nat → Nat) (l : List (AmericanPutScheduleConsecutiveExchangeProve.Entry d)) (t x : Nat),         Eq           (AmericanPutScheduleConsecutiveExchangeProve.price             (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law l).get             (instHDiv.hDiv x.cast (instHMul.hMul N.cast (instHPow.hPow d.cast t))) fun u =>             AmericanPutScheduleConsecutiveExchangeProve.strikes N k (instHAdd.hAdd t u))           (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.units k l t x).cast             (instHMul.hMul (instHMul.hMul N.cast (instHPow.hPow d.cast t))               (instHPow.hPow (instHMul.hMul 5 d.cast) l.length)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.price_z": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (k : Nat → Real) (F : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : Real) (t : Nat),       Eq (AmericanPutScheduleConsecutiveExchangeProve.price F s fun u => k (instHAdd.hAdd t u))         (instHAdd.hAdd (instHSub.hSub (k t) s) (AmericanPutScheduleConsecutiveExchangeProve.z k (List.ofFn F) t s))",
+      "AmericanPutScheduleConsecutiveExchangeProve.products_eq": "∀ (a b : AmericanPutScheduleConsecutiveExchangeProve.Row) (j : Nat),   Eq (AmericanPutScheduleConsecutiveExchangeProve.products a b j)     ((Multiset.map (fun q => instHMul.hMul (a q.fst) (b q.snd))           (Finset.filter (fun q => And (instLTNat.lt q.snd.val j) (instLENat.le j q.fst.val)) Finset.univ).val).sort       fun x1 x2 => GE.ge x1 x2)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rank_eq": "∀ {A B : AmericanPutScheduleConsecutiveExchangeProve.Law 5} {a b : AmericanPutScheduleConsecutiveExchangeProve.Row}   {d : Nat},   instLTNat.lt 0 d →     (∀ (i : Fin 5), Eq (A.val i) (instHDiv.hDiv (a i).cast d.cast)) →       (∀ (i : Fin 5), Eq (B.val i) (instHDiv.hDiv (b i).cast d.cast)) →         ∀ (j m : Nat),           Eq             (AmericanPutScheduleConsecutiveExchangeProve.topSum m               (AmericanPutScheduleConsecutiveExchangeProve.cross j A B))             (instHMul.hMul (AmericanPutScheduleConsecutiveExchangeProve.rank a b j m).cast               (Real.instInv.inv (instHPow.hPow d.cast 2)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.rat_avg": "∀ {n : Nat} {A : AmericanPutScheduleConsecutiveExchangeProve.Law n},   (∀ (i : Fin n), AmericanPutScheduleConsecutiveExchangeProve.RatVal (A.val i)) →     ∀ {f : Real → Real},       (∀ (y : Real),           AmericanPutScheduleConsecutiveExchangeProve.RatVal y →             AmericanPutScheduleConsecutiveExchangeProve.RatVal (f y)) →         ∀ {x : Real},           AmericanPutScheduleConsecutiveExchangeProve.RatVal x →             AmericanPutScheduleConsecutiveExchangeProve.RatVal (AmericanPutScheduleConsecutiveExchangeProve.avg A f x)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rat_late": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)),   (∀ (A : AmericanPutScheduleConsecutiveExchangeProve.Law n),       List.instMembership.mem W A → ∀ (i : Fin n), AmericanPutScheduleConsecutiveExchangeProve.RatVal (A.val i)) →     ∀ {K : Real},       AmericanPutScheduleConsecutiveExchangeProve.RatVal K →         AmericanPutScheduleConsecutiveExchangeProve.RatVal (AmericanPutScheduleConsecutiveExchangeProve.late hn W K)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rect": "∀ {n : Nat} (j : Nat),   Eq (Finset.filter (fun q => And (instLTNat.lt q.snd.val j) (instLENat.le j q.fst.val)) Finset.univ)     (Finset.instSProd.sprod (AmericanPutScheduleConsecutiveExchangeProve.hi n j)       (AmericanPutScheduleConsecutiveExchangeProve.lo n j))",
+      "AmericanPutScheduleConsecutiveExchangeProve.rev_swap": "∀ {n : Nat} (U V W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n))   (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   Eq (instHAppendOfAppend.hAppend U (List.cons A (instHAppendOfAppend.hAppend V (List.cons B W)))).reverse     (instHAppendOfAppend.hAppend W.reverse       (List.cons B (instHAppendOfAppend.hAppend V.reverse (List.cons A U.reverse))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.reverse_cut_one": "And   (instLTNat.lt     (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowB       AmericanPutScheduleConsecutiveExchangeProve.rowA 1 4)     (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowA       AmericanPutScheduleConsecutiveExchangeProve.rowB 1 4))   (And     (instLTNat.lt       (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowC         AmericanPutScheduleConsecutiveExchangeProve.rowA 1 4)       (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowA         AmericanPutScheduleConsecutiveExchangeProve.rowC 1 4))     (And       (instLTNat.lt         (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowC           AmericanPutScheduleConsecutiveExchangeProve.rowB 1 4)         (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowB           AmericanPutScheduleConsecutiveExchangeProve.rowC 1 4))       (And         (instLTNat.lt           (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowE             AmericanPutScheduleConsecutiveExchangeProve.rowD 1 4)           (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowD             AmericanPutScheduleConsecutiveExchangeProve.rowE 1 4))         (And           (instLTNat.lt             (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowF               AmericanPutScheduleConsecutiveExchangeProve.rowD 1 4)             (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowD               AmericanPutScheduleConsecutiveExchangeProve.rowF 1 4))           (And             (instLTNat.lt               (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowG                 AmericanPutScheduleConsecutiveExchangeProve.rowD 1 4)               (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowD                 AmericanPutScheduleConsecutiveExchangeProve.rowG 1 4))             (And               (instLTNat.lt                 (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowF                   AmericanPutScheduleConsecutiveExchangeProve.rowE 1 4)                 (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowE                   AmericanPutScheduleConsecutiveExchangeProve.rowF 1 4))               (And                 (instLTNat.lt                   (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowG                     AmericanPutScheduleConsecutiveExchangeProve.rowE 1 4)                   (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowE                     AmericanPutScheduleConsecutiveExchangeProve.rowG 1 4))                 (instLTNat.lt                   (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowG                     AmericanPutScheduleConsecutiveExchangeProve.rowF 1 4)                   (AmericanPutScheduleConsecutiveExchangeProve.rank AmericanPutScheduleConsecutiveExchangeProve.rowF                     AmericanPutScheduleConsecutiveExchangeProve.rowG 1 4)))))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.reverse_schedule": "∀ {n T : Nat} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),   Eq (List.ofFn (Function.comp L Fin.rev)) (List.ofFn L).reverse",
+      "AmericanPutScheduleConsecutiveExchangeProve.rows_mono": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) {f : Real → Real},   Monotone f → ∀ {x : Real}, Real.instLT.lt 0 x → Monotone (AmericanPutScheduleConsecutiveExchangeProve.rows A B f x)",
+      "AmericanPutScheduleConsecutiveExchangeProve.sharp_gap": "Eq   (instHSub.hSub     (AmericanPutScheduleConsecutiveExchangeProve.price       (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA List.nil))).get       1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 22500 AmericanPutScheduleConsecutiveExchangeProve.pairK))     (AmericanPutScheduleConsecutiveExchangeProve.price       (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law           (List.cons AmericanPutScheduleConsecutiveExchangeProve.eA             (List.cons AmericanPutScheduleConsecutiveExchangeProve.eC List.nil))).get       1 (AmericanPutScheduleConsecutiveExchangeProve.strikes 22500 AmericanPutScheduleConsecutiveExchangeProve.pairK)))   (13 / 22500)",
+      "AmericanPutScheduleConsecutiveExchangeProve.shift_list": "∀ (l r : List Real),   List.Pairwise (fun x1 x2 => GE.ge x1 x2) l →     Eq l.length r.length →       ∀ (f : Real → Real),         Monotone f →           ∀ (d : Real),             (∀ (m : Nat),                 instLENat.le m l.length →                   Real.instLE.le (List.map f (List.take m l)).sum (List.map f (List.take m r)).sum) →               Real.instLE.le (List.map (fun x => AmericanPutScheduleConsecutiveExchangeProve.cut d (f x)) l).sum                 (List.map (fun x => AmericanPutScheduleConsecutiveExchangeProve.cut d (f x)) r).sum",
+      "AmericanPutScheduleConsecutiveExchangeProve.sort_bound": "∀ {n T : Nat} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),   AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L →     ∀ (F : List (AmericanPutScheduleConsecutiveExchangeProve.Law n) → Real),       (∀ (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),           AmericanPutScheduleConsecutiveExchangeProve.Passes A B →             ∀ (U V W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)),               Real.instLE.le                 (F (instHAppendOfAppend.hAppend U (List.cons B (instHAppendOfAppend.hAppend V (List.cons A W)))))                 (F (instHAppendOfAppend.hAppend U (List.cons A (instHAppendOfAppend.hAppend V (List.cons B W)))))) →         ∀ (p : Equiv.Perm (Fin T)),           Real.instLE.le (F (List.ofFn (Function.comp L (EquivLike.toFunLike.coe p)))) (F (List.ofFn L))",
+      "AmericanPutScheduleConsecutiveExchangeProve.split_one": "∀ {n T : Nat} (F G : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (a : Fin T),   (∀ (i : Fin T), Ne i a → Eq (F i) (G i)) →     Exists fun V =>       Exists fun W =>         And (Eq (List.ofFn F) (instHAppendOfAppend.hAppend V (List.cons (F a) W)))           (And (Eq (List.ofFn G) (instHAppendOfAppend.hAppend V (List.cons (G a) W))) (Eq V.length a.val))",
+      "AmericanPutScheduleConsecutiveExchangeProve.split_sum": "∀ {n : Nat} (j : Nat) (f : Fin n → Real),   Eq     (instHAdd.hAdd ((AmericanPutScheduleConsecutiveExchangeProve.lo n j).sum fun i => f i)       ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i => f i))     (Finset.univ.sum fun i => f i)",
+      "AmericanPutScheduleConsecutiveExchangeProve.split_two": "∀ {n T : Nat} (F G : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (a b : Fin T),   instLTFin.lt a b →     (∀ (i : Fin T), Ne i a → Ne i b → Eq (F i) (G i)) →       Exists fun U =>         Exists fun V =>           Exists fun W =>             And               (Eq (List.ofFn F)                 (instHAppendOfAppend.hAppend U (List.cons (F a) (instHAppendOfAppend.hAppend V (List.cons (F b) W)))))               (And                 (Eq (List.ofFn G)                   (instHAppendOfAppend.hAppend U (List.cons (G a) (instHAppendOfAppend.hAppend V (List.cons (G b) W)))))                 (Eq (instHAdd.hAdd (instHAdd.hAdd a.val V.length) 1) b.val))",
+      "AmericanPutScheduleConsecutiveExchangeProve.strict_pair": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   Not (AmericanPutScheduleConsecutiveExchangeProve.Passes A B) →     ∀ (U W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)),       Exists fun s =>         Exists fun k =>           And (Real.instLT.lt 0 s)             (And               (AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath                 (instHAdd.hAdd (instHAdd.hAdd U.length W.length) 2) k)               (Real.instLT.lt                 (AmericanPutScheduleConsecutiveExchangeProve.z k                   (instHAppendOfAppend.hAppend U (List.cons A (List.cons B W))) 0 s)                 (AmericanPutScheduleConsecutiveExchangeProve.z k                   (instHAppendOfAppend.hAppend U (List.cons B (List.cons A W))) 0 s)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.suffix_linear": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real)   (t : Nat) {K : Real},   Real.instLT.lt 0 K →     Real.instLE.le (k t) K →       (∀ (i : Nat), instLTNat.lt t i → Eq (k i) (AmericanPutScheduleConsecutiveExchangeProve.late hn W K)) →         ∀ (x : Real),           Real.instLE.le K x → Eq (AmericanPutScheduleConsecutiveExchangeProve.z k W t x) (instHSub.hSub x (k t))",
+      "AmericanPutScheduleConsecutiveExchangeProve.suffix_value": "∀ {n : Nat} (hn : instLTNat.lt 0 n) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real)   (t : Nat) {K : Real},   Real.instLT.lt 0 K →     Eq (k t) K →       (∀ (i : Nat), instLTNat.lt t i → Eq (k i) (AmericanPutScheduleConsecutiveExchangeProve.late hn W K)) →         Eq (AmericanPutScheduleConsecutiveExchangeProve.z k W t) (AmericanPutScheduleConsecutiveExchangeProve.cut K)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testAB": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawA   AmericanPutScheduleConsecutiveExchangeProve.lawB",
+      "AmericanPutScheduleConsecutiveExchangeProve.testAC": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawA     AmericanPutScheduleConsecutiveExchangeProve.lawC)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testBA": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawB     AmericanPutScheduleConsecutiveExchangeProve.lawA)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testBC": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawB   AmericanPutScheduleConsecutiveExchangeProve.lawC",
+      "AmericanPutScheduleConsecutiveExchangeProve.testCA": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawC     AmericanPutScheduleConsecutiveExchangeProve.lawA)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testCB": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawC     AmericanPutScheduleConsecutiveExchangeProve.lawB)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testDE": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawD   AmericanPutScheduleConsecutiveExchangeProve.lawE",
+      "AmericanPutScheduleConsecutiveExchangeProve.testDF": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawD     AmericanPutScheduleConsecutiveExchangeProve.lawF)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testDG": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawD     AmericanPutScheduleConsecutiveExchangeProve.lawG)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testED": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawE     AmericanPutScheduleConsecutiveExchangeProve.lawD)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testEF": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawE   AmericanPutScheduleConsecutiveExchangeProve.lawF",
+      "AmericanPutScheduleConsecutiveExchangeProve.testEG": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawE     AmericanPutScheduleConsecutiveExchangeProve.lawG)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testFD": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawF     AmericanPutScheduleConsecutiveExchangeProve.lawD)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testFE": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawF     AmericanPutScheduleConsecutiveExchangeProve.lawE)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testFG": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawF   AmericanPutScheduleConsecutiveExchangeProve.lawG",
+      "AmericanPutScheduleConsecutiveExchangeProve.testGD": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawG     AmericanPutScheduleConsecutiveExchangeProve.lawD)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testGE": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawG     AmericanPutScheduleConsecutiveExchangeProve.lawE)",
+      "AmericanPutScheduleConsecutiveExchangeProve.testGF": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProve.lawG     AmericanPutScheduleConsecutiveExchangeProve.lawF)",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "Exists fun A =>   Exists fun B =>     Exists fun C =>       And         (Eq A.val           (Matrix.vecCons (19 / 30)             (Matrix.vecCons (28 / 30)               (Matrix.vecCons (31 / 30) (Matrix.vecCons (31 / 30) (Matrix.vecCons (41 / 30) Matrix.vecEmpty))))))         (And           (Eq B.val             (Matrix.vecCons (25 / 30)               (Matrix.vecCons (26 / 30)                 (Matrix.vecCons (29 / 30) (Matrix.vecCons (32 / 30) (Matrix.vecCons (38 / 30) Matrix.vecEmpty))))))           (And             (Eq C.val               (Matrix.vecCons (26 / 30)                 (Matrix.vecCons (27 / 30)                   (Matrix.vecCons (27 / 30) (Matrix.vecCons (35 / 30) (Matrix.vecCons (35 / 30) Matrix.vecEmpty))))))             (And (AmericanPutScheduleConsecutiveExchangeProve.Passes A B)               (And (AmericanPutScheduleConsecutiveExchangeProve.Passes B C)                 (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes A C))                   (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes B A))                     (And (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes C B))                       (Not (AmericanPutScheduleConsecutiveExchangeProve.Passes C A)))))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.threshold": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j m : Nat),   instLTNat.lt j n →     instLENat.le 1 m →       instLENat.le m (instHMul.hMul j (instHSub.hSub n j)) →         Exists fun K =>           And (Multiset.instMembership.mem (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) K)             (Real.instLE.le               (instHSub.hSub                 (AmericanPutScheduleConsecutiveExchangeProve.topSum m                   (AmericanPutScheduleConsecutiveExchangeProve.cross j B A))                 (AmericanPutScheduleConsecutiveExchangeProve.topSum m                   (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)))               (instHSub.hSub                 (AmericanPutScheduleConsecutiveExchangeProve.total                   (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)                   (AmericanPutScheduleConsecutiveExchangeProve.cut K))                 (AmericanPutScheduleConsecutiveExchangeProve.total                   (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)                   (AmericanPutScheduleConsecutiveExchangeProve.cut K))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.total_cross": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (j : Nat) (f : Real → Real),   Eq (AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) f)     ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i =>       (AmericanPutScheduleConsecutiveExchangeProve.lo n j).sum fun a => f (instHMul.hMul (A.val i) (B.val a)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.total_sort": "∀ (D : Multiset Real) (f : Real → Real),   Eq (AmericanPutScheduleConsecutiveExchangeProve.total D f) (List.map f (D.sort fun x1 x2 => GE.ge x1 x2)).sum",
+      "AmericanPutScheduleConsecutiveExchangeProve.unique_sorted": "∀ {n T : Nat},   Real.instLT.lt 0 n.cast →     ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (p q : Equiv.Perm (Fin T)),       AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (Function.comp L (EquivLike.toFunLike.coe p)) →         (Antitone fun i => (L (EquivLike.toFunLike.coe q i)).variance) →           Eq (Function.comp L (EquivLike.toFunLike.coe p)) (Function.comp L (EquivLike.toFunLike.coe q))",
+      "AmericanPutScheduleConsecutiveExchangeProve.unit_price": "∀ {N d : Nat},   instLTNat.lt 0 d →     instLTNat.lt 0 N →       ∀ (k : Nat → Nat) (l : List (AmericanPutScheduleConsecutiveExchangeProve.Entry d)),         Eq           (AmericanPutScheduleConsecutiveExchangeProve.price             (List.map AmericanPutScheduleConsecutiveExchangeProve.Entry.law l).get 1             (AmericanPutScheduleConsecutiveExchangeProve.strikes N k))           (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.units k l 0 N).cast             (instHMul.hMul N.cast (instHPow.hPow (instHMul.hMul 5 d.cast) l.length)))",
+      "AmericanPutScheduleConsecutiveExchangeProve.valA": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawA.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowA i).cast 30)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valB": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawB.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowB i).cast 30)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valC": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawC.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowC i).cast 30)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valD": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawD.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowD i).cast 58)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valE": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawE.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowE i).cast 58)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valF": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawF.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowF i).cast 58)",
+      "AmericanPutScheduleConsecutiveExchangeProve.valG": "∀ (i : Fin 5),   Eq (AmericanPutScheduleConsecutiveExchangeProve.lawG.val i)     (instHDiv.hDiv (AmericanPutScheduleConsecutiveExchangeProve.rowG i).cast 58)",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "∀ {n T : Nat},   instLENat.le 2 n →     instLENat.le 2 T →       ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n),         And (Exists fun q => Antitone fun i => (L (EquivLike.toFunLike.coe q i)).variance)           (∀ (q : Equiv.Perm (Fin T)),             (Antitone fun i => (L (EquivLike.toFunLike.coe q i)).variance) →               And                 (Iff                   (Exists fun p =>                     AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L                       (Function.comp L (EquivLike.toFunLike.coe p)))                   (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass                     (Function.comp L (EquivLike.toFunLike.coe q))))                 (And                   (Iff                     (Exists fun p =>                       AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L                         (Function.comp L (EquivLike.toFunLike.coe p)))                     (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass                       (Function.comp L (EquivLike.toFunLike.coe q))))                   (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass                       (Function.comp L (EquivLike.toFunLike.coe q)) →                     And                       (∀ (p : Equiv.Perm (Fin T)),                         Iff                           (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L                             (Function.comp L (EquivLike.toFunLike.coe p)))                           (Eq (Function.comp L (EquivLike.toFunLike.coe p))                             (Function.comp L (EquivLike.toFunLike.coe q))))                       (∀ (p : Equiv.Perm (Fin T)),                         Iff                           (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L                             (Function.comp L (EquivLike.toFunLike.coe p)))                           (Eq (Function.comp L (EquivLike.toFunLike.coe p))                             (Function.comp L (Function.comp (EquivLike.toFunLike.coe q) Fin.rev)))))))",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_rigid": "∀ {n : Nat},   Real.instLT.lt 0 n.cast →     ∀ {A B : AmericanPutScheduleConsecutiveExchangeProve.Law n},       AmericanPutScheduleConsecutiveExchangeProve.Passes A B →         And (Real.instLE.le B.variance A.variance) (Eq B.variance A.variance → Eq B A)",
+      "AmericanPutScheduleConsecutiveExchangeProve.weighted": "∀ {n : Nat} (u v : Fin n → Real),   (∀ (j : Nat), Real.instLE.le 0 ((AmericanPutScheduleConsecutiveExchangeProve.hi n j).sum fun i => u i)) →     Monotone v →       (∀ (i : Fin n), Real.instLE.le 0 (v i)) → Real.instLE.le 0 (Finset.univ.sum fun i => instHMul.hMul (v i) (u i))",
+      "AmericanPutScheduleConsecutiveExchangeProve.z_list_le": "∀ {n : Nat} (l r : List Real),   List.Pairwise (fun x1 x2 => GE.ge x1 x2) l →     Eq l.length r.length →       (∀ (m : Nat), instLENat.le m l.length → Real.instLE.le (List.take m l).sum (List.take m r).sum) →         ∀ (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (k : Nat → Real) (t : Nat) (x : Real),           Real.instLT.lt 0 x →             Real.instLE.le               (List.map (fun a => AmericanPutScheduleConsecutiveExchangeProve.z k W t (instHMul.hMul x a)) l).sum               (List.map (fun a => AmericanPutScheduleConsecutiveExchangeProve.z k W t (instHMul.hMul x a)) r).sum",
+      "AmericanPutScheduleConsecutiveExchangeProve.z_mono": "∀ {n : Nat} (k : Nat → Real) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (t : Nat),   Monotone (AmericanPutScheduleConsecutiveExchangeProve.z k W t)",
+      "AmericanPutScheduleConsecutiveExchangeProve.z_nn": "∀ {n : Nat} (k : Nat → Real) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (t : Nat) (x : Real),   Real.instLE.le 0 (AmericanPutScheduleConsecutiveExchangeProve.z k W t x)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses": "Exists fun n =>   Exists fun T =>     Exists fun x => Exists fun x => Exists fun L => AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw     AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw)   (Multiset.instSingleton.singleton (1 / 2))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_ne": "Ne   (AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw     AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw)   (AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw     AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw     AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw)   (Multiset.instSingleton.singleton (3 / 2))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_le_price": "∀ {n T : Nat} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : Real) (k : Nat → Real)   (τ : (Fin T → Fin n) → Fin (instHAdd.hAdd T 1)),   AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L τ →     Real.instLE.le (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k τ)       (AmericanPutScheduleConsecutiveExchangeProve.price L s k)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_stop": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun x => 1) fun x => 0)   0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun x => 1) fun x => 1)   (1 / 4)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait_ne": "Ne   (AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun x => 1) fun x => 1)   0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_hypotheses": "Exists fun n =>   Exists fun A =>     Exists fun B =>       Exists fun U =>         Exists fun W =>           Exists fun j =>             Exists fun m =>               Exists fun x =>                 Exists fun x =>                   Exists fun x =>                     Exists fun x =>                       Exists fun x =>                         And (Ne U List.nil)                           (And (Ne W List.nil)                             (∀ (H : AmericanPutScheduleConsecutiveExchangeProve.Law n),                               List.instMembership.mem (List.cons A (List.cons B (instHAppendOfAppend.hAppend U W))) H →                                 ∀ (i : Fin n), Exists fun q => Eq q.cast (H.val i)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_const": "∀ {n T : Nat} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (t : Fin (instHAdd.hAdd T 1)),   AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L fun x => t",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_first_draw": "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime   (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun ω => ite (Eq (ω 0) 0) 1 2",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStrikePath_drop": "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun t => ite (instLTNat.lt t 2) 1 (1 / 2)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMax_const": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax   (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun x =>   AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMin_const": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin   (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun x =>   AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_exists": "Exists fun A => Eq A.val (Matrix.vecCons (1 / 2) (Matrix.vecCons (3 / 2) Matrix.vecEmpty))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_decreasing": "Not (Exists fun A => Eq A.val (Matrix.vecCons (3 / 2) (Matrix.vecCons (1 / 2) Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_mean_two": "Not (Exists fun A => Eq A.val (Matrix.vecCons 2 (Matrix.vecCons 2 Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_zero": "Not (Exists fun A => Eq A.val (Matrix.vecCons 0 (Matrix.vecCons 2 Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread": "Eq AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.maxEntry (3 / 2)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread_ne": "Ne AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.maxEntry 1",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.neighboursPass_spread_flat": "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass   (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_anticipating": "Not   (AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun ω => ite (Eq (ω 0) 0) 0 1)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_index": "Not   (AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw) fun ω => ite (Eq (ω 0) 0) 1 2)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_rise": "Not (AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun t => ite (instLTNat.lt t 2) (1 / 2) 1)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_zero": "Not (AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun x => 0)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMax_flat_spread": "Not   (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw Matrix.vecEmpty))     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMin_spread_flat": "Not   (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty))     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_neighboursPass_flat_spread": "Not   (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw Matrix.vecEmpty)))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread": "Not   (AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw     AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.passes_spread_flat": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw   AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le": "Real.instLE.le   (AmericanPutScheduleConsecutiveExchangeProve.price     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw Matrix.vecEmpty))     1 fun t => ite (instLTNat.lt t 2) 1 (1 / 2))   0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.price     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 fun x => 1)   (1 / 4)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step_ne": "Ne   (AmericanPutScheduleConsecutiveExchangeProve.price     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 fun x => 1)   0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_spread_flat_ge": "Real.instLE.le (1 / 4)   (AmericanPutScheduleConsecutiveExchangeProve.price     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty))     1 fun t => ite (instLTNat.lt t 2) 1 (1 / 2))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_one_up_ne": "Ne   (AmericanPutScheduleConsecutiveExchangeProve.stock     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun x => 1) 1)   (9 / 4)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_start": "∀ (ω : Fin 2 → Fin 2),   Eq     (AmericanPutScheduleConsecutiveExchangeProve.stock       (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 ω 0)     1",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_two_up": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.stock     (fun x => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun x => 1) 2)   (9 / 4)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.swap_laws": "∀ {n : Nat} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n),   Eq (Function.comp (Matrix.vecCons A (Matrix.vecCons B Matrix.vecEmpty)) (EquivLike.toFunLike.coe (Equiv.swap 0 1)))     (Matrix.vecCons B (Matrix.vecCons A Matrix.vecEmpty))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_one_singleton": "∀ (x : Real), Eq (AmericanPutScheduleConsecutiveExchangeProve.topSum 1 (Multiset.instSingleton.singleton x)) x",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two": "Eq   (AmericanPutScheduleConsecutiveExchangeProve.topSum 2     (Multiset.instInsert.insert 1 (Multiset.instInsert.insert 3 (Multiset.instSingleton.singleton 2))))   5",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two_ne": "Ne   (AmericanPutScheduleConsecutiveExchangeProve.topSum 2     (Multiset.instInsert.insert 1 (Multiset.instInsert.insert 3 (Multiset.instSingleton.singleton 2))))   4",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_flat": "Eq AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw.variance 0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_hypotheses": "Exists fun n =>   Exists fun T =>     Exists fun x =>       Exists fun x =>         Exists fun L =>           Exists fun q =>             Exists fun x =>               AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (Function.comp L (EquivLike.toFunLike.coe q))",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread": "Eq AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.variance (1 / 4)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne": "Ne AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.variance 0",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous": "Exists fun n => Exists fun T => Exists fun x => Exists fun x => Exists fun L => True",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous": "Exists fun n => Exists fun T => Exists fun x => Exists fun x => Exists fun L => True",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous": "Exists fun n =>   Exists fun A =>     Exists fun B =>       Exists fun U =>         Exists fun W =>           Exists fun j =>             Exists fun m => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True"
+    },
+    "verify_axiom_queries_count": 210,
+    "trusted_definition_surface": [
+      "AmericanPutScheduleConsecutiveExchangeProve.Above (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Entry (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Entry.law (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Entry.mk (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Entry.row (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.mk (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.val (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.variance (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Passes (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.RatVal (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Row (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.Rule (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.avg (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.branch (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.cut (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.descend (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.descend._f (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eA (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eA._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eB (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eB._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eC (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eC._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eD (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eD._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eE (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eE._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eF (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eF._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eG (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.eG._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.five (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.five._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.fourK (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.fourK.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.hi (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
+      "AmericanPutScheduleConsecutiveExchangeProve.late (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.late._f (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.late.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawA (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawA._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawA._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawA._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawA._proof_4 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawB (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawB._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawB._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawB._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawC (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawC._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawC._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawC._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawD (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawD._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawD._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawD._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawD._proof_4 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawE (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawE._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawE._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawE._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawF (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawF._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawF._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawF._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawG (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawG._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawG._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lawG._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.lo (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
+      "AmericanPutScheduleConsecutiveExchangeProve.margin (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.mkRow (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.mkRow._proof_5 (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.mkRow._proof_6 (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.mkRow._proof_7 (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.orders4 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pairAvg (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pairK (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pairK.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pair_gap._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pairs5 (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.pairsAt (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.path (AmericanPutScheduleConsecutiveExchangeProve.Gap)",
+      "AmericanPutScheduleConsecutiveExchangeProve.price (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.products (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.putIn (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.putIn._f (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.putIn.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rank (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowA (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowB (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowC (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowD (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowE (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowF (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rowG (AmericanPutScheduleConsecutiveExchangeProve.Examples)",
+      "AmericanPutScheduleConsecutiveExchangeProve.rows (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
+      "AmericanPutScheduleConsecutiveExchangeProve.stock (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.strikes (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.tests (AmericanPutScheduleConsecutiveExchangeProve.Numbers)",
+      "AmericanPutScheduleConsecutiveExchangeProve.tie (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.topSum (AmericanPutScheduleConsecutiveExchangeProve.Defs)",
+      "AmericanPutScheduleConsecutiveExchangeProve.total (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
+      "AmericanPutScheduleConsecutiveExchangeProve.tripleK (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.tripleK.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Prices)",
+      "AmericanPutScheduleConsecutiveExchangeProve.units (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.units._f (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.units.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
+      "AmericanPutScheduleConsecutiveExchangeProve.z (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.z._f (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProve.z.match_1 (AmericanPutScheduleConsecutiveExchangeProve.Tree)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw._proof_1 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw._proof_2 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw._proof_3 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw._proof_4 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw._proof_5 (AmericanPutScheduleConsecutiveExchangeProve.Sanity)"
+    ],
+    "custom_definition_count": 130,
+    "spec_comparator_checked": 21,
+    "spec_comparator_theorems_checked": 5,
+    "spec_comparator_definitions_checked": 16,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "∀ {n T : ℕ}, 2 ≤ n → 2 ≤ T → ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), [AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L L, AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ Fin.rev), AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L].TFAE",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "∀ {n : ℕ} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j m : ℕ), 1 ≤ j → j < n → 1 ≤ m → m ≤ j * (n - j) → AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) → 0 < (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ ∧ ∃ (k : ℕ → ℝ), AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath (U.length + W.length + 2) k ∧ {t ∈ Finset.range (U.length + W.length + 2) | k (t + 1) < k t}.card ≤ 3 ∧ (AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A) - AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B)) / ↑n ^ (U.length + 2) ≤ AmericanPutScheduleConsecutiveExchangeProve.price (U ++ B :: A :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k - AmericanPutScheduleConsecutiveExchangeProve.price (U ++ A :: B :: W).get (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹ k ∧ ((∀ H ∈ A :: B :: (U ++ W), ∀ (i : Fin n), ∃ (q : ℚ), ↑q = H.val i) → (∃ (q : ℚ), ↑q = (List.map AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry U).prod⁻¹) ∧ ∀ t ≤ U.length + W.length + 2, ∃ (q : ℚ), ↑q = k t)",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "∀ {n T : ℕ}, 2 ≤ n → 2 ≤ T → ∀ (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), (∃ (q : Equiv.Perm (Fin T)), Antitone fun (i : Fin T) => (L (q i)).variance) ∧ ∀ (q : Equiv.Perm (Fin T)), (Antitone fun (i : Fin T) => (L (q i)).variance) → ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ ⇑p)) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q)) ∧ ((∃ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ ⇑p)) ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q)) ∧ (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q) → (∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax L (L ∘ ⇑p) ↔ L ∘ ⇑p = L ∘ ⇑q) ∧ ∀ (p : Equiv.Perm (Fin T)), AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin L (L ∘ ⇑p) ↔ L ∘ ⇑p = L ∘ ⇑q ∘ Fin.rev)",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (B : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (C : AmericanPutScheduleConsecutiveExchangeProve.Law 5), A.val = ![19 / 30, 28 / 30, 31 / 30, 31 / 30, 41 / 30] ∧ B.val = ![25 / 30, 26 / 30, 29 / 30, 32 / 30, 38 / 30] ∧ C.val = ![26 / 30, 27 / 30, 27 / 30, 35 / 30, 35 / 30] ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes A B ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes B C ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes A C ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes B A ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes C B ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes C A",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "∃ (D : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (E : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (F : AmericanPutScheduleConsecutiveExchangeProve.Law 5) (G : AmericanPutScheduleConsecutiveExchangeProve.Law 5), D.val = ![5 / 58, 40 / 58, 40 / 58, 40 / 58, 165 / 58] ∧ E.val = ![15 / 58, 35 / 58, 40 / 58, 65 / 58, 135 / 58] ∧ F.val = ![20 / 58, 30 / 58, 55 / 58, 80 / 58, 105 / 58] ∧ G.val = ![25 / 58, 25 / 58, 70 / 58, 85 / 58, 85 / 58] ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes D E ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes E F ∧ AmericanPutScheduleConsecutiveExchangeProve.Passes F G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes D F ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes D G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes E G ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes E D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes F E ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G F ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes F D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G D ∧ ¬AmericanPutScheduleConsecutiveExchangeProve.Passes G E"
+    },
+    "statement_sha256": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "f63359db1327fbe83d8293f83182ef494a2d150a6271e5ec3763a0ecdda66a0a",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "00ce092406d840d3df1147d9ca1ec21b56b45503d1522b34d4692953fb92e47b",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "81a4d575a07b7f71e33c6cc588608b53a9140126b4cb1b98b118077b5a1b6f0a",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "2a74b6d92f509cf18cf43645c49d8a5ea121119887cf26acfc53f0830a2644a6",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "3877fca7a84c5fbf34359e0dee1b0cc8b399c59193361b19e3789bd9b38d2b72"
+    },
+    "binders": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": 5,
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": 12,
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": 5,
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": 0,
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": 0
+    },
+    "witness_coverage": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "required",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "required",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "required",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "inapplicable",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "inapplicable"
+    },
+    "nonvacuity": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "∃ (n : ℕ) (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) (B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j : ℕ) (m : ℕ) (_ : 1 ≤ j) (_ : j < n) (_ : 1 ≤ m) (_ : m ≤ j * (n - j)) (_ : AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)), True",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "True",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "True"
+    },
+    "witnesses": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous"
+      ],
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous"
+      ],
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": [],
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": [],
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous"
+      ]
+    },
+    "surface": [
+      "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+      "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.mk",
+      "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+      "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "AmericanPutScheduleConsecutiveExchangeProve.stock",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.variance"
+    ],
+    "domain_model_surface": [
+      "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+      "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "AmericanPutScheduleConsecutiveExchangeProve.cross",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law",
+      "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+      "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "AmericanPutScheduleConsecutiveExchangeProve.stock",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath",
+      "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "AmericanPutScheduleConsecutiveExchangeProve.Law.variance"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+        "details": [
+          "iSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
+        "details": [
+          "iSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous",
+        "statement": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_anticipating",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun (ω : Fin 1 → Fin 2) => if ω 0 = 0 then 0 else 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses",
+        "statement": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass L"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.cross",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw = {1 / 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.passes_spread_flat",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMax_const",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_zero",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun (x : ℕ) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_first_draw",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun (ω : Fin 2 → Fin 2) => if ω 0 = 0 then 1 else 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.stock",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_one_up_ne",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.stock (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun (x : Fin 2) => 1) 1 ≠ 9 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.stock",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_start",
+        "statement": "∀ (ω : Fin 2 → Fin 2), AmericanPutScheduleConsecutiveExchangeProve.stock (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 ω 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_rise",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun (t : ℕ) => if t < 2 then 1 / 2 else 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.neighboursPass_spread_flat",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.val"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_zero",
+        "statement": "¬∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 2), A.val = ![0, 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.val"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_mean_two",
+        "statement": "¬∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 2), A.val = ![2, 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.topSum"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_one_singleton",
+        "statement": "∀ (x : ℝ), AmericanPutScheduleConsecutiveExchangeProve.topSum 1 {x} = x"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMax_flat_spread",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax ![AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw] ![AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun (x : ℕ) => 1) fun (x : Fin 1 → Fin 2) => 1) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMin_spread_flat",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw] ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+          "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_hypotheses",
+        "statement": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (q : Equiv.Perm (Fin T)) (_ : Antitone fun (i : Fin T) => (L (q i)).variance), AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass (L ∘ ⇑q)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.val"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.law_exists",
+        "statement": "∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 2), A.val = ![1 / 2, 3 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_const",
+        "statement": "∀ {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (t : Fin (T + 1)), AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L fun (x : Fin T → Fin n) => t"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.cross",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_ne",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw ≠ AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_index",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw) fun (ω : Fin 2 → Fin 2) => if ω 0 = 0 then 1 else 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_stop",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun (x : ℕ) => 1) fun (x : Fin 1 → Fin 2) => 0) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMin_const",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait_ne",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun (x : ℕ) => 1) fun (x : Fin 1 → Fin 2) => 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.stock",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_two_up",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.stock (fun (x : Fin 2) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 (fun (x : Fin 2) => 1) 2 = 9 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+          "AmericanPutScheduleConsecutiveExchangeProve.cross",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.val"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_hypotheses",
+        "statement": "∃ (n : ℕ) (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) (B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j : ℕ) (m : ℕ) (_ : 1 ≤ j) (_ : j < n) (_ : 1 ≤ m) (_ : m ≤ j * (n - j)) (_ : AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)), U ≠ [] ∧ W ≠ [] ∧ ∀ H ∈ A :: B :: (U ++ W), ∀ (i : Fin n), ∃ (q : ℚ), ↑q = H.val i"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.topSum"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two_ne",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.topSum 2 {1, 3, 2} ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.maxEntry = 3 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.variance = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.val"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_decreasing",
+        "statement": "¬∃ (A : AmericanPutScheduleConsecutiveExchangeProve.Law 2), A.val = ![3 / 2, 1 / 2]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.topSum"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.topSum 2 {1, 3, 2} = 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.variance ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.price",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.price_spread_flat_ge",
+        "statement": "1 / 4 ≤ AmericanPutScheduleConsecutiveExchangeProve.price ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw] 1 fun (t : ℕ) => if t < 2 then 1 else 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.isStrikePath_drop",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath 2 fun (t : ℕ) => if t < 2 then 1 else 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_flat",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw.variance = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread_ne",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.maxEntry ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+          "AmericanPutScheduleConsecutiveExchangeProve.price"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_le_price",
+        "statement": "∀ {n T : ℕ} (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n) (s : ℝ) (k : ℕ → ℝ) (τ : (Fin T → Fin n) → Fin (T + 1)), AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime L τ → AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff L s k τ ≤ AmericanPutScheduleConsecutiveExchangeProve.price L s k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+          "AmericanPutScheduleConsecutiveExchangeProve.cross"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous",
+        "statement": "∃ (n : ℕ) (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) (B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j : ℕ) (m : ℕ) (_ : 1 ≤ j) (_ : j < n) (_ : 1 ≤ m) (_ : m ≤ j * (n - j)) (_ : AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_neighboursPass_flat_spread",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass ![AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous",
+        "statement": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.price",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step_ne",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.price (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 fun (x : ℕ) => 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Law"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.swap_laws",
+        "statement": "∀ {n : ℕ} (A B : AmericanPutScheduleConsecutiveExchangeProve.Law n), ![A, B] ∘ ⇑(Equiv.swap 0 1) = ![B, A]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.price",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.price (fun (x : Fin 1) => AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw) 1 fun (x : ℕ) => 1) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.cross",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.cross 1 AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw = {3 / 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread",
+        "statement": "¬AmericanPutScheduleConsecutiveExchangeProve.Passes AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.price",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le",
+        "statement": "(AmericanPutScheduleConsecutiveExchangeProve.price ![AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw] 1 fun (t : ℕ) => if t < 2 then 1 else 1 / 2) ≤ 0"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_le_price",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_stop",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_hypotheses",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_const",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_first_draw",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.isStrikePath_drop",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMax_const",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMin_const",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.law_exists",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.neighboursPass_spread_flat",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.passes_spread_flat",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.price_spread_flat_ge",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_start",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_two_up",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.swap_laws",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_one_singleton",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_flat",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_hypotheses",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread"
+      ],
+      "negative": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_decreasing",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_mean_two",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_zero",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_anticipating",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_index",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_rise",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_zero",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMax_flat_spread",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMin_spread_flat",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_neighboursPass_flat_spread",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_one_up_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two_ne",
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne"
+      ]
+    }
+  },
+  "target": "AmericanPutScheduleConsecutiveExchangeProve",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean",
+  "source_files": 17,
+  "sources_sha256": "8ef4e874854b173a910a96e0b2d974287650610c02a99c38482ae46bfd5f319f",
+  "per_file_sha256": {
+    "AmericanPutScheduleConsecutiveExchangeProve.lean": "59c12d0391f495880bce9b4582f0ec10b9608f99b7f96f7c46e7998d2b624bdc",
+    "AmericanPutScheduleConsecutiveExchangeProve/Arithmetic.lean": "f73fce01a4ff5a458f702de41c5bef75730c7641c43e925bd45c11690fb7da46",
+    "AmericanPutScheduleConsecutiveExchangeProve/Comparison.lean": "6da4397ab4ce3424e459f6125cb1b71be18fd1db7c2694cfe33e1c77c4bf979a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Defs.lean": "de9fa16984cf1a540dc9c7e60dfc8b68c40f5943d64ab6cbc36bd13bb335454a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Examples.lean": "0ea5768bc91bba7a905a964a43c0b9b707198f64ea8aaafaaead9b6588f61e4a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Exchange.lean": "79d0c7fce57e7349f2aa872d44442d53de2b0c2e19c76abcfe6403fb7be38430",
+    "AmericanPutScheduleConsecutiveExchangeProve/Gap.lean": "55a1bec3aec7043712238315079755141fcbf328121645480cb59fe5f4259a0f",
+    "AmericanPutScheduleConsecutiveExchangeProve/Main.lean": "35ea81ce47db2f356cc475a2700bf41aa7ec588bd353f87f23ecfd98d84db7b4",
+    "AmericanPutScheduleConsecutiveExchangeProve/Numbers.lean": "ab0cddebbea80c34d753847ab0193fa111ebd81bb6010cd7f9e1fa8d067a7aac",
+    "AmericanPutScheduleConsecutiveExchangeProve/Ordering.lean": "546318d3c76ff8cacade5fb7161058b979858ab88f1f498c27694d1ffa33f9ae",
+    "AmericanPutScheduleConsecutiveExchangeProve/Prices.lean": "28b8ab8ba7f5fd0d68525e331e78a92ff85c9b1844d94e70a9b3b8482fa833fe",
+    "AmericanPutScheduleConsecutiveExchangeProve/Ranks.lean": "c3d1a23ab1d1434e8d746126198768469b60d5fffd78c003ff246919de6822cd",
+    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "ff83d2408b683472360cf88b2ce8ca58ee0d1b7e10a3869ad09371d9a5df4e40",
+    "AmericanPutScheduleConsecutiveExchangeProve/Tree.lean": "c566e8ed54ac99f7d5de427ec1789efdaec48ef68e97bbf83a5f555f5ff7e28c",
+    "AmericanPutScheduleConsecutiveExchangeProve/Variance.lean": "d79d81d37793948292d931a4fa47ff6840b1babbae150e607ff89fd57f552646",
+    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "d03878af618443dfbe3bec31402f00eab1329ae2d3d9ebd60e1cdef744219492",
+    "AmericanPutScheduleConsecutiveExchangeProve/Witness.lean": "b6bd790e447b1e208d8b12c993df7f5e7d24907b92c37264b98938e82334277a"
+  },
+  "inputs_sha256": {
+    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "d03878af618443dfbe3bec31402f00eab1329ae2d3d9ebd60e1cdef744219492",
+    "AmericanPutScheduleConsecutiveExchangeProve.lean": "59c12d0391f495880bce9b4582f0ec10b9608f99b7f96f7c46e7998d2b624bdc",
+    "AmericanPutScheduleConsecutiveExchangeProve/Arithmetic.lean": "f73fce01a4ff5a458f702de41c5bef75730c7641c43e925bd45c11690fb7da46",
+    "AmericanPutScheduleConsecutiveExchangeProve/Comparison.lean": "6da4397ab4ce3424e459f6125cb1b71be18fd1db7c2694cfe33e1c77c4bf979a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Defs.lean": "de9fa16984cf1a540dc9c7e60dfc8b68c40f5943d64ab6cbc36bd13bb335454a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Examples.lean": "0ea5768bc91bba7a905a964a43c0b9b707198f64ea8aaafaaead9b6588f61e4a",
+    "AmericanPutScheduleConsecutiveExchangeProve/Exchange.lean": "79d0c7fce57e7349f2aa872d44442d53de2b0c2e19c76abcfe6403fb7be38430",
+    "AmericanPutScheduleConsecutiveExchangeProve/Gap.lean": "55a1bec3aec7043712238315079755141fcbf328121645480cb59fe5f4259a0f",
+    "AmericanPutScheduleConsecutiveExchangeProve/Main.lean": "35ea81ce47db2f356cc475a2700bf41aa7ec588bd353f87f23ecfd98d84db7b4",
+    "AmericanPutScheduleConsecutiveExchangeProve/Numbers.lean": "ab0cddebbea80c34d753847ab0193fa111ebd81bb6010cd7f9e1fa8d067a7aac",
+    "AmericanPutScheduleConsecutiveExchangeProve/Ordering.lean": "546318d3c76ff8cacade5fb7161058b979858ab88f1f498c27694d1ffa33f9ae",
+    "AmericanPutScheduleConsecutiveExchangeProve/Prices.lean": "28b8ab8ba7f5fd0d68525e331e78a92ff85c9b1844d94e70a9b3b8482fa833fe",
+    "AmericanPutScheduleConsecutiveExchangeProve/Ranks.lean": "c3d1a23ab1d1434e8d746126198768469b60d5fffd78c003ff246919de6822cd",
+    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "ff83d2408b683472360cf88b2ce8ca58ee0d1b7e10a3869ad09371d9a5df4e40",
+    "AmericanPutScheduleConsecutiveExchangeProve/Tree.lean": "c566e8ed54ac99f7d5de427ec1789efdaec48ef68e97bbf83a5f555f5ff7e28c",
+    "AmericanPutScheduleConsecutiveExchangeProve/Variance.lean": "d79d81d37793948292d931a4fa47ff6840b1babbae150e607ff89fd57f552646",
+    "AmericanPutScheduleConsecutiveExchangeProve/Witness.lean": "b6bd790e447b1e208d8b12c993df7f5e7d24907b92c37264b98938e82334277a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "29cb0566ea6ceeaedb70b7cb7d20232a67d98fc7a2a6d0a2f883a8f5e5440d02"
+  },
+  "per_file_code_signatures": {
+    "AmericanPutScheduleConsecutiveExchangeProve.lean": {
+      "code_sha256": "64c031aa4c7aeb10c49c0b287b804be269bb5a0a3fc6a62bf736271e1b4ee41b",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Arithmetic.lean": {
+      "code_sha256": "54d266c49bf0f4db4481c64391e2e5ed0ae8833d0c9e8ffffe5535ad1f602a84",
+      "code_lines": 69,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Comparison.lean": {
+      "code_sha256": "5c48a6f19cb612bb1d13a39b5b35efe588597bafe9e9c3ef639a58a337b20310",
+      "code_lines": 57,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Defs.lean": {
+      "code_sha256": "add7c555d75c1df9209df3f9f43e86d8441f9d01e514ce6000d9bddadef4aefe",
+      "code_lines": 49,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Examples.lean": {
+      "code_sha256": "3f02a04e89c6cabe9e4195b3bc6613dbaa07467f1c0b4462cead8d85954b9a36",
+      "code_lines": 166,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          143,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Exchange.lean": {
+      "code_sha256": "33ab5474037c3afb70f72fb5c267eb8c91de81aac9db913bfb19a7449264a75f",
+      "code_lines": 40,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Gap.lean": {
+      "code_sha256": "4d885ee6a979a089df9cd2a0cdd07f878ab0145096b3437089ad36294585a351",
+      "code_lines": 180,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          160,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Main.lean": {
+      "code_sha256": "3945788926684e69309d9620b092db1b7cd32b6ab11b51c444c315257ff4b50b",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Numbers.lean": {
+      "code_sha256": "0f5d4a981cfae7570da22962d456eaa0ff7dd2062f3279765c61d292d6cbdef5",
+      "code_lines": 86,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Ordering.lean": {
+      "code_sha256": "ea3bd442d18947759f73b9604af0301e015e39b4f26d6c7127494f94b92f0f53",
+      "code_lines": 135,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Prices.lean": {
+      "code_sha256": "211f94996469bf43cc9427d8dc8d16898fc3317a19d5e08f403ca23bf2d3a684",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Ranks.lean": {
+      "code_sha256": "e0a99f249dc01a6c0b2c8f905ad23f7ac90815a05ba9736325dad5f7b835d0a0",
+      "code_lines": 214,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": {
+      "code_sha256": "0566402914a718a48f9981dc3b5d3216c521885b0c6df1d87fb6d2eed23c2a3b",
+      "code_lines": 267,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "mod_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          116,
+          false,
+          "mod_doc"
+        ],
+        [
+          138,
+          false,
+          "mod_doc"
+        ],
+        [
+          155,
+          false,
+          "mod_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          220,
+          false,
+          "mod_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Tree.lean": {
+      "code_sha256": "50fe589d06b776fa012f38c7d9abbb978a9a4299df904f083ee8b0ae200311a6",
+      "code_lines": 148,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Variance.lean": {
+      "code_sha256": "44de7901de6d803dda1046aaa70c20b36aa354c930b13fb9973ea3b317367e25",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": {
+      "code_sha256": "49f9c937d96e41df3e0f0c7f72d4588fdb5048711980e2977f4b817420cc08e9",
+      "code_lines": 212,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AmericanPutScheduleConsecutiveExchangeProve/Witness.lean": {
+      "code_sha256": "895464585bcbc1a98894dd5b14311a06bdd900dd4d572eef186c5b8925541ec3",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "29cb0566ea6ceeaedb70b7cb7d20232a67d98fc7a2a6d0a2f883a8f5e5440d02",
+    "lakefile.toml": "9d3b154a90786ae5214876f427e31b01c1e246faba8ee991af5eda51127dd7e4"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_anticipating",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.passes_spread_flat",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMax_const",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_zero",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_first_draw",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_one_up_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_start",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_rise",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.neighboursPass_spread_flat",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_zero",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_mean_two",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_one_singleton",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMax_flat_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMin_spread_flat",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_hypotheses",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_exists",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_const",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_index",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_stop",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMin_const",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.stock_two_up",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_hypotheses",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_decreasing",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_spread_flat_ge",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.isStrikePath_drop",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_flat",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_le_price",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_neighboursPass_flat_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step_ne",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.swap_laws",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 27,
+    "negative_tests": 18,
+    "errors": []
+  }
+}

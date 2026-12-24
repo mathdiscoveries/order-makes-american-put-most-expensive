@@ -1,0 +1,314 @@
+'AmericanPutScheduleConsecutiveExchangeProve.AC_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.AC_drops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.AC_products' depends on axioms: [propext]
+'AmericanPutScheduleConsecutiveExchangeProve.Above.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.RatVal.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.RatVal.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.RatVal.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.RatVal.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.above_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.avg_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.avg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cancel_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.chain_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cross_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cross_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cut_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.cut_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.descend_eq' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.distinct4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.five_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.hi_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.hi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.hinge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.hinge_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.hinge_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.interior_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.late_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.lex_smaller' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginAB' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginAC' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginBC' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginDE' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginDF' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginDG' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginEF' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginEG' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.marginFG' depends on axioms: [propext, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.max_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.max_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.max_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.min_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.min_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.must_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numACB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numBAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numBCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numCAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numCBA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDEFG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDEGF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDFEG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDFGE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDGEF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numDGFE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEDFG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEDGF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEFDG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEFGD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEGDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numEGFD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFDEG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFDGE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFEDG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFEGD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFGDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numFGED' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGDEF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGDFE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGEDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGEFD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGFDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.numGFED' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.pair_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.passes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.path_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.pay_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.pay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.pay_now' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.prefix_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceACB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceBAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceBCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceCAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceCBA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceDEFG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.priceGFED' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.price_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.price_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.price_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.price_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.products_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rat_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rat_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rev_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.reverse_cut_one' depends on axioms: [propext]
+'AmericanPutScheduleConsecutiveExchangeProve.reverse_schedule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.rows_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.sharp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.shift_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.sort_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.split_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.split_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.split_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.strict_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.suffix_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.suffix_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testAB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testBA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testBC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testCA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testCB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testDG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testED' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testEF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testEG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testFD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testFE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testFG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testGD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testGE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.testGF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.total_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.total_sort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.unique_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.unit_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.valG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.variance_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.z_list_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.z_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProve.z_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.cross_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_le_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_stop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.expectedPayoff_wait_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.isStoppingTime_first_draw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.isStrikePath_drop' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMax_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.isUniversalMin_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.law_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_decreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_mean_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.law_not_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.maxEntry_spread_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.neighboursPass_spread_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_anticipating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStoppingTime_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isStrikePath_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMax_flat_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_isUniversalMin_spread_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_neighboursPass_flat_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.passes_spread_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.price_spread_flat_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.stock_one_up_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.stock_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.stock_two_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.swap_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_one_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.topSum_two_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.variance_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_hypotheses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

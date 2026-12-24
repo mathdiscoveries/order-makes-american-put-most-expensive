@@ -1,0 +1,132 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Consecutive comparisons characterize universally extremal American put schedules"
+  description: "For n, T ≥ 2, consider a known schedule of T independent stock returns. Each draw is uniform on a sorted list of n positive real multipliers with mean one, allowing repeats. The holder observes the drawn values and may exercise from date zero through T. The schedule maximizes the American put price over all permutations for every positive spot and every deterministic positive nonincreasing discounted strike path exactly when each neighbouring pair passes the cross-product test. The same tests characterize universal minimality of the reverse. Lean proves 5 of 5 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/order-makes-american-put-most-expensive"
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+
+classification:
+  arxiv: ["q-fin.PR", "math.PR"]
+  msc2020: ["91G20", "60G40"]
+
+sources:
+  - title: "Consecutive comparisons characterize universally extremal American put schedules"
+    authors: ["Tyler B. Hughes"]
+    id: "https://mathdiscoveries.org/results/order-makes-american-put-most-expensive"
+    type: original-proof
+    location: "sources/target.md and sources/proof.md, Sections 1 through 7"
+    relationship: other
+    author_endorsement: participated
+    note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Convex order for path-dependent derivatives: a dynamic programming approach"
+    authors: ["Pagès"]
+    id: "arXiv:1407.6348"
+    type: paper
+    location: "https://arxiv.org/abs/1407.6348"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Comparison of coefficients at successive dates."
+  - title: "On optimal ordering in the optimal stopping problem"
+    authors: ["Agrawal", "Sethuraman", "Zhang"]
+    id: "arXiv:1911.05096"
+    type: paper
+    location: "https://arxiv.org/abs/1911.05096"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Optimal ordering for independent reward observations."
+  - title: "Total Positivity Properties of American Options"
+    authors: ["Glasserman", "Li", "Pirjol"]
+    id: "arXiv:2611.23495"
+    type: paper
+    location: "https://arxiv.org/abs/2611.23495"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Total positivity of American option prices."
+  - title: "Properties of American option prices"
+    authors: ["Ekström"]
+    id: "doi:10.1016/j.spa.2004.05.002"
+    type: paper
+    location: "https://doi.org/10.1016/j.spa.2004.05.002"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Comparison of volatility levels."
+  - title: "Prophet inequalities and order selection in optimal stopping problems"
+    authors: ["Hill"]
+    id: "doi:10.1090/s0002-9939-1983-0691293-4"
+    type: paper
+    location: "https://doi.org/10.1090/s0002-9939-1983-0691293-4"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Prophet inequalities and the choice of observation order."
+  - title: "Selection of order of observation in optimal stopping problems"
+    authors: ["Hill", "Hordijk"]
+    id: "doi:10.2307/3213757"
+    type: paper
+    location: "https://doi.org/10.2307/3213757"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Choice of order in optimal stopping."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "AmericanPutScheduleConsecutiveExchangeProve"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean"
+  sanity_file: "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 5
+  exact_claims: 5
+  total_claims: 5
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All five statements in comparator.json under the hypotheses in Challenge.lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the library proofs and reports the axioms of the five compared theorems."
+      prompting_notes: "The source statement and proof supplied the specification and proof strategy."
+  spend_usd: "not tracked"
+  notes: "The human author built and operated the automated workflow and oversees release decisions. AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The Lean 4 kernel checked the library during lake build. Verify.lean reported the axioms of each proved comparison theorem. Challenge.lean contains specification placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "All five claims retain their full scope. The proof iterates finite prefix inequalities, uses a lexicographic choice of permutation and proves strict variance separation by discrete summation by parts."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "AmericanPutScheduleConsecutiveExchangeProve"
+  theorems:
+    - name: "consecutive_comparison"
+      informal: "In the model in the project description, the two universal extrema and passing all neighbouring comparisons are equivalent."
+    - name: "failed_cut_witness"
+      informal: "At any allowed cut and rank with positive deficit δ, take any prefix U and suffix W of laws of the same size. At the reciprocal of the product of the prefix maxima there is a strike path with at most three strict drops for which swapping the failing pair raises price by at least δ divided by n to the power length(U)+2. The spot and strikes are rational if all entries are rational."
+    - name: "variance_order_criterion"
+      informal: "In the same model a nonincreasing variance order exists. For every such order, passing its neighbouring comparisons is equivalent to existence of either universal extremum separately. When it passes, exactly that list and its reverse attain the respective universal extrema, allowing identical laws to exchange places."
+    - name: "three_laws_not_transitive"
+      informal: "Among distinct rows of the specified triple of five-entry laws, exactly AB and BC pass."
+    - name: "four_laws_not_transitive"
+      informal: "Among distinct rows of the specified quadruple of five-entry laws, exactly DE, EF and FG pass."

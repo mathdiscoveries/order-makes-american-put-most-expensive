@@ -1,0 +1,64 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Consecutive comparisons characterize universally extremal American put schedules",
+  "description": "For n, T ≥ 2, consider a known schedule of T independent stock returns. Each draw is uniform on a sorted list of n positive real multipliers with mean one, allowing repeats. The holder observes the drawn values and may exercise from date zero through T. The schedule maximizes the American put price over all permutations for every positive spot and every deterministic positive nonincreasing discounted strike path exactly when each neighbouring pair passes the cross-product test. The same tests characterize universal minimality of the reverse. Lean proves 5 of 5 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "American put",
+    "optimal stopping",
+    "majorization",
+    "q-fin.PR",
+    "math.PR",
+    "MSC 2020: 91G20",
+    "MSC 2020: 60G40"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/order-makes-american-put-most-expensive",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:1407.6348",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1911.05096",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.23495",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.spa.2004.05.002",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/s0002-9939-1983-0691293-4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/3213757",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

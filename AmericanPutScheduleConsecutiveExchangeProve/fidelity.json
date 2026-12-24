@@ -1,0 +1,266 @@
+{
+  "schema_version": 2,
+  "target": "AmericanPutScheduleConsecutiveExchangeProve",
+  "discipline": "econ-finance",
+  "sources_sha256": "8ef4e874854b173a910a96e0b2d974287650610c02a99c38482ae46bfd5f319f",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 210,
+    "specification_definitions": 14,
+    "compared_theorems": 5,
+    "supporting": 205,
+    "note": "Verify.lean executes #print axioms on all 210 public theorems (5 compared theorems listed in comparator.json, 157 supporting library theorems, and 48 sanity and nonvacuity witness theorems in Sanity.lean); all 210 use only standard Lean axioms (propext, Classical.choice, Quot.sound) with allow_native_decide = false. The 14 specification definitions in Defs.lean/Challenge.lean (plus Law.mk) and internal helper definitions/structures/abbrevs lack standalone #print axioms queries; their axiom dependencies are checked transitively through the 210 queried theorems and verified against Challenge.lean by the spec comparator (21 checked items: 5 theorems and 16 specification definition/constructor declarations, 0 mismatches)."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "For every such schedule the following three assertions are equivalent. 1. For every p, s, k as above, P(L;s,k) ≥ P(L^p;s,k). 2. For every p, s, k as above, P(L^rev;s,k) ≤ P(L^p;s,k). 3. For every 1 ≤ i < T, L_i ⪰ L_{i+1}.",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison",
+      "lean_statement_sha256": "f63359db1327fbe83d8293f83182ef494a2d150a6271e5ec3763a0ecdda66a0a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous"
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "let A, B be any two laws, let U, W be any fixed lists of laws, possibly empty, of combined length T−2, and let r = |U|+1. If for some allowed j, m δ = S_m(D_j(B,A)) − S_m(D_j(A,B)) > 0, then at the spot s = (∏_{H∈U} max H)^{-1} [...] there exists a strike path with at most three strict drops such that P((U,B,A,W);s,k) − P((U,A,B,W);s,k) ≥ δ/n^{r+1}. [Theorem context: At any allowed cut and rank with positive deficit δ, take any prefix U and suffix W of laws of the same size. At the reciprocal of the product of the prefix maxima there is a strike path with at most three strict drops for which swapping the failing pair raises price by at least δ divided by n to the power length(U)+2. The spot and strikes are rational if all entries are rational.]",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "lean_statement_sha256": "00ce092406d840d3df1147d9ca1ec21b56b45503d1522b34d4692953fb92e47b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "For rational laws this witness can be taken entirely rational. [Theorem context: At any allowed cut and rank with positive deficit δ, take any prefix U and suffix W of laws of the same size. At the reciprocal of the product of the prefix maxima there is a strike path with at most three strict drops for which swapping the failing pair raises price by at least δ divided by n to the power length(U)+2. The spot and strikes are rational if all entries are rational.]",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "lean_statement_sha256": "00ce092406d840d3df1147d9ca1ec21b56b45503d1522b34d4692953fb92e47b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "For any multiset of laws, order them by nonincreasing variance [...], breaking ties arbitrarily. A universally maximizing ordering exists if and only if this sorted list satisfies assertion 3, and the same criterion determines existence of a universally minimizing ordering. When they exist, the sorted list and its reverse are respectively the unique universal maximum and minimum up to permutations of identical laws.",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion",
+      "lean_statement_sha256": "81a4d575a07b7f71e33c6cc588608b53a9140126b4cb1b98b118077b5a1b6f0a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous"
+    },
+    {
+      "id": "C5a",
+      "is_main": true,
+      "informal_statement": "In each display every row satisfies ⪰ against the next row and against no other row.",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+      "lean_statement_sha256": "2a74b6d92f509cf18cf43645c49d8a5ea121119887cf26acfc53f0830a2644a6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable"
+    },
+    {
+      "id": "C5b",
+      "is_main": true,
+      "informal_statement": "In each display every row satisfies ⪰ against the next row and against no other row.",
+      "lean_theorem": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+      "lean_statement_sha256": "3877fca7a84c5fbf34359e0dee1b0cc8b399c59193361b19e3789bd9b38d2b72",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "kind": "junk_value_api",
+      "justification": "Uses Real iSup over Fin n, which returns junk 0 only when n = 0. Law.maxEntry appears only in failed_cut_witness, whose hypotheses 1 ≤ j and j < n enforce n ≥ 2 > 0, so Fin n is finite and nonempty and iSup equals the exact maximum entry; verified by Sanity.maxEntry_spread and Gap.max_prod."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "kind": "division_operator",
+      "justification": "Divides by (n : ℝ), which could yield junk 0 only if n = 0. Law.variance appears only in variance_order_criterion, which enforces hn : 2 ≤ n, guaranteeing (n : ℝ) ≥ 2 > 0."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (not flagged by the kernel audit): the subtraction (A.val i - 1) is in ℝ, not truncating Nat subtraction."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "kind": "nat_truncating_sub",
+      "justification": "Nat subtraction n - j in m ≤ j * (n - j) is guarded by the preceding hypothesis j < n, so n - j ≥ 1 and never truncates."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "kind": "division_operator",
+      "justification": "Divides by (n : ℝ) ^ T. Every compared theorem invoking price/expectedPayoff enforces 2 ≤ n (explicitly in consecutive_comparison and variance_order_criterion, and via 1 ≤ j < n in failed_cut_witness), so (n : ℝ) ^ T > 0."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only false positive (not flagged by the kernel audit): the subtraction k (τ ω).val - stock L s ω (τ ω).val is in ℝ, not truncating Nat subtraction."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "kind": "division_operator",
+      "justification": "Divides by (n : ℝ) ^ (U.length + 2) and takes the real inverse ((U.map Law.maxEntry).prod)⁻¹. Hypotheses 1 ≤ j < n force n ≥ 2 > 0, and every entry of every law is strictly positive (Law.pos), so the product of maxEntry over U is strictly positive (explicitly proved as the first conjunct 0 < ((U.map Law.maxEntry).prod)⁻¹)."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+      "kind": "nat_truncating_sub",
+      "justification": "Nat subtraction n - j in hmj : m ≤ j * (n - j) is guarded by hjn : j < n, so n - j ≥ 1 and never truncates."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+      "kind": "division_operator",
+      "justification": "Real division by the constant nonzero literal 58 : ℝ."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "kind": "junk_value_api",
+      "justification": "Uses Real iSup over the subtype {τ : (Fin T → Fin n) → Fin (T + 1) // IsStoppingTime L τ}. This subtype is always finite and always nonempty (witnessed by constant stopping time τ = 0, Tree.now L), so the range is finite and nonempty and iSup is always the exact attained maximum (proved in Tree.optimal)."
+    },
+    {
+      "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+      "kind": "division_operator",
+      "justification": "Real division by the constant nonzero literal 30 : ℝ."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work as a finite n-atom equal-weight positive mean-one return law, specializing discrete-time finite-support multiplicative martingale return factors as in Cox, Ross, and Rubinstein, 'Option pricing: A simplified approach', Journal of Financial Economics 7(3), 1979, pp. 229-263; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Matches the claimed theorem scope exactly: nondecreasing (allowing repeated entries) n-tuple of strictly positive real numbers summing to n, so uniform sampling over Fin n gives a positive mean-one return factor for n ≥ 1; real entries are permitted with rationals as a special case."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.stock",
+      "discipline": "econ-finance",
+      "canonical_reference": "Cox, Ross, and Rubinstein, 'Option pricing: A simplified approach', Journal of Financial Economics 7(3), 1979, pp. 229-263, and Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer, 2004, Ch. 1; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact discrete-time multiplicative price process M_t = s · ∏_{i < t} X_i with empty product M_0 = s."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
+      "discipline": "econ-finance",
+      "canonical_reference": "Shiryaev, Optimal Stopping Rules, Springer, 1978, Ch. 2, and Chow, Robbins, and Siegmund, Great Expectations: The Theory of Optimal Stopping, Houghton Mifflin, 1971, Ch. 1; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact finite-space stopping-time measurability for the natural filtration generated by realized return values (trivial at date 0), taking values in {0, ..., T}; explicitly compares realized values (L i).val (ω i) rather than raw indices ω i so tied atoms cannot be split."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+      "discipline": "econ-finance",
+      "canonical_reference": "Bensoussan, 'On the theory of option pricing', Acta Applicandae Mathematicae 2(2), 1984, pp. 139-158, and Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact expectation E[(k_τ - M_τ)^+] under independent uniform draws over Fin T → Fin n (each path weighted 1 / n ^ T, with n ≥ 2 in all main theorems)."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.price",
+      "discipline": "econ-finance",
+      "canonical_reference": "Snell, 'Applications of martingale system theorems', Transactions of the American Mathematical Society 73(2), 1952, pp. 293-312, and Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4 (Theorem 4.4.1); stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact discrete-time discounted American put price sup_τ E[(k_τ - M_τ)^+] over all value-adapted stopping times τ ∈ {0, ..., T}; supremum is attained over a finite nonempty set (Tree.optimal)."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (generalizing deterministic discounted constant strikes k_t = K / (1 + r)^t in discrete-time American put pricing, Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4); stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact deterministic nonincreasing positive strike vector k_0 ≥ k_1 ≥ ... ≥ k_T > 0; values at t > T are never read by expectedPayoff or price."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.topSum",
+      "discipline": "econ-finance",
+      "canonical_reference": "Marshall, Olkin, and Arnold, Inequalities: Theory of Majorization and Its Applications, 2nd ed., Springer, 2011, Ch. 1 (Definition A.2), and Hardy, Littlewood, and Pólya, Inequalities, Cambridge University Press, 1934; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact sum S_m(D) of the m largest elements of a finite real multiset D counted with multiplicity, with S_0(D) = 0."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.cross",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact multiset D_j(A, B) = {a_i b_l : 1 ≤ l ≤ j < i ≤ n} translated to zero-based Fin n indices (l < j ≤ i) with multiplicities preserved via Multiset.map."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work (applying weak submajorization from Marshall, Olkin, and Arnold, Inequalities: Theory of Majorization and Its Applications, 2nd ed., Springer, 2011, Ch. 1, to each cut cross-product multiset); stated in the opening definitions of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact pairwise comparison A ⪰ B requiring topSum m (cross j B A) ≤ topSum m (cross j A B) for all 1 ≤ j < n and 1 ≤ m ≤ j * (n - j)."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact consecutive-pair condition ∀ i with i + 1 < T, Passes (L i) (L (i + 1))."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact universal maximality of schedule S over all permutations p : Equiv.Perm (Fin T), spots s > 0, and strike paths IsStrikePath T k."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact universal minimality of schedule S over all permutations p : Equiv.Perm (Fin T), spots s > 0, and strike paths IsStrikePath T k."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+      "discipline": "econ-finance",
+      "canonical_reference": "Standard maximum of a finite real set (e.g., Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill, 1976, Ch. 1); stated in the quantitative witness theorem of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact maximum entry max H = ⨆ i : Fin n, H.val i for n ≥ 1 (enforced by 1 ≤ j < n wherever used)."
+    },
+    {
+      "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+      "discipline": "econ-finance",
+      "canonical_reference": "Feller, An Introduction to Probability Theory and Its Applications, Vol. I, 3rd ed., Wiley, 1968, Ch. IX, §4 (variance of a discrete random variable); stated in the existence and uniqueness theorem of the write-up and Challenge.lean.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Exact variance n⁻¹ ∑_i (a_i - 1)² of a mean-one uniform n-atom law for n ≥ 1 (enforced by 2 ≤ n wherever used)."
+    }
+  ]
+}

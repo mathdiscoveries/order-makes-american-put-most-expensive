@@ -1,0 +1,104 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "bb15d2c1746fbf6d233e52555fd4abbe1b7155e5e7e1007a4bf3ef58c733b72d",
+    "lake-manifest.json": "29cb0566ea6ceeaedb70b7cb7d20232a67d98fc7a2a6d0a2f883a8f5e5440d02",
+    "lakefile.toml": "9d3b154a90786ae5214876f427e31b01c1e246faba8ee991af5eda51127dd7e4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "a2c771742ba5e749f44aedb2515d2d5f1dae2fc27e11c2e3564f18b62313cb9a",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real",
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "∃ (n : ℕ) (A : AmericanPutScheduleConsecutiveExchangeProve.Law n) (B : AmericanPutScheduleConsecutiveExchangeProve.Law n) (U : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (W : List (AmericanPutScheduleConsecutiveExchangeProve.Law n)) (j : ℕ) (m : ℕ) (_ : 1 ≤ j) (_ : j < n) (_ : 1 ≤ m) (_ : m ≤ j * (n - j)) (_ : AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j A B) < AmericanPutScheduleConsecutiveExchangeProve.topSum m (AmericanPutScheduleConsecutiveExchangeProve.cross j B A)), True",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "True",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "True",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "∃ (n : ℕ) (T : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ T) (L : Fin T → AmericanPutScheduleConsecutiveExchangeProve.Law n), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison": "f63359db1327fbe83d8293f83182ef494a2d150a6271e5ec3763a0ecdda66a0a",
+      "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness": "00ce092406d840d3df1147d9ca1ec21b56b45503d1522b34d4692953fb92e47b",
+      "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive": "3877fca7a84c5fbf34359e0dee1b0cc8b399c59193361b19e3789bd9b38d2b72",
+      "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive": "2a74b6d92f509cf18cf43645c49d8a5ea121119887cf26acfc53f0830a2644a6",
+      "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion": "81a4d575a07b7f71e33c6cc588608b53a9140126b4cb1b98b118077b5a1b6f0a"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "AmericanPutScheduleConsecutiveExchangeProve"
+}

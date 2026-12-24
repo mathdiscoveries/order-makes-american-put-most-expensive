@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AmericanPutScheduleConsecutiveExchangeProve.consecutive_comparison",
+    "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
+    "AmericanPutScheduleConsecutiveExchangeProve.variance_order_criterion",
+    "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
+    "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}
