@@ -1,8 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean",
-  "declarations_verified": 210,
-  "axioms_stdout_sha256": "edfcec0dca041a6834a0ca604f094c989e789261b6aec0d29c6d750a6fbc5dec",
+  "declarations_verified": 211,
+  "axioms_stdout_sha256": "65458641427c16a5d8a9dafc540bc0199690d44c45a92ccd223566b788c21012",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -388,9 +388,10 @@
       "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_spread_ne": "Ne AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw.variance 0",
       "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_nonvacuous": "Exists fun n => Exists fun T => Exists fun x => Exists fun x => Exists fun L => True",
       "AmericanPutScheduleConsecutiveExchangeProveSanity.variance_order_criterion_nonvacuous": "Exists fun n => Exists fun T => Exists fun x => Exists fun x => Exists fun L => True",
-      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous": "Exists fun n =>   Exists fun A =>     Exists fun B =>       Exists fun U =>         Exists fun W =>           Exists fun j =>             Exists fun m => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True"
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous": "Exists fun n =>   Exists fun A =>     Exists fun B =>       Exists fun U =>         Exists fun W =>           Exists fun j =>             Exists fun m => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_application": "Iff   (AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty))     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty)))   (AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass     (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw       (Matrix.vecCons AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw Matrix.vecEmpty)))"
     },
-    "verify_axiom_queries_count": 210,
+    "verify_axiom_queries_count": 211,
     "trusted_definition_surface": [
       "AmericanPutScheduleConsecutiveExchangeProve.Above (AmericanPutScheduleConsecutiveExchangeProve.Ranks)",
       "AmericanPutScheduleConsecutiveExchangeProve.Entry (AmericanPutScheduleConsecutiveExchangeProve.Arithmetic)",
@@ -1447,10 +1448,29 @@
         ],
         "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le",
         "statement": "(AmericanPutScheduleConsecutiveExchangeProve.price ![AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw] 1 fun (t : ℕ) => if t < 2 then 1 else 1 / 2) ≤ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
+          "AmericanPutScheduleConsecutiveExchangeProve.Law",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw",
+          "AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw",
+          "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass"
+        ],
+        "name": "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_application",
+        "statement": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw] ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw] ↔ AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass ![AmericanPutScheduleConsecutiveExchangeProveSanity.spreadLaw, AmericanPutScheduleConsecutiveExchangeProveSanity.flatLaw]"
       }
     ],
     "definition_tests": {
       "affirmative": [
+        "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_application",
         "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_hypotheses",
         "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_flat_spread",
         "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat",
@@ -1505,7 +1525,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean",
   "source_files": 17,
-  "sources_sha256": "8ef4e874854b173a910a96e0b2d974287650610c02a99c38482ae46bfd5f319f",
+  "sources_sha256": "a2a98fd48385268ad40c78db862649abe97553cd75393b001e86580bc9992159",
   "per_file_sha256": {
     "AmericanPutScheduleConsecutiveExchangeProve.lean": "59c12d0391f495880bce9b4582f0ec10b9608f99b7f96f7c46e7998d2b624bdc",
     "AmericanPutScheduleConsecutiveExchangeProve/Arithmetic.lean": "f73fce01a4ff5a458f702de41c5bef75730c7641c43e925bd45c11690fb7da46",
@@ -1519,14 +1539,14 @@
     "AmericanPutScheduleConsecutiveExchangeProve/Ordering.lean": "546318d3c76ff8cacade5fb7161058b979858ab88f1f498c27694d1ffa33f9ae",
     "AmericanPutScheduleConsecutiveExchangeProve/Prices.lean": "28b8ab8ba7f5fd0d68525e331e78a92ff85c9b1844d94e70a9b3b8482fa833fe",
     "AmericanPutScheduleConsecutiveExchangeProve/Ranks.lean": "c3d1a23ab1d1434e8d746126198768469b60d5fffd78c003ff246919de6822cd",
-    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "ff83d2408b683472360cf88b2ce8ca58ee0d1b7e10a3869ad09371d9a5df4e40",
+    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "3d112fc65128ba76c5adf020f4b195bce8fe0437b484bc100c57086d70cbdb9c",
     "AmericanPutScheduleConsecutiveExchangeProve/Tree.lean": "c566e8ed54ac99f7d5de427ec1789efdaec48ef68e97bbf83a5f555f5ff7e28c",
     "AmericanPutScheduleConsecutiveExchangeProve/Variance.lean": "d79d81d37793948292d931a4fa47ff6840b1babbae150e607ff89fd57f552646",
-    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "d03878af618443dfbe3bec31402f00eab1329ae2d3d9ebd60e1cdef744219492",
+    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "ad224c360710a4721a79e547adef7877ab8d58c4719d8edf92b37f184d8a3e7d",
     "AmericanPutScheduleConsecutiveExchangeProve/Witness.lean": "b6bd790e447b1e208d8b12c993df7f5e7d24907b92c37264b98938e82334277a"
   },
   "inputs_sha256": {
-    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "d03878af618443dfbe3bec31402f00eab1329ae2d3d9ebd60e1cdef744219492",
+    "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": "ad224c360710a4721a79e547adef7877ab8d58c4719d8edf92b37f184d8a3e7d",
     "AmericanPutScheduleConsecutiveExchangeProve.lean": "59c12d0391f495880bce9b4582f0ec10b9608f99b7f96f7c46e7998d2b624bdc",
     "AmericanPutScheduleConsecutiveExchangeProve/Arithmetic.lean": "f73fce01a4ff5a458f702de41c5bef75730c7641c43e925bd45c11690fb7da46",
     "AmericanPutScheduleConsecutiveExchangeProve/Comparison.lean": "6da4397ab4ce3424e459f6125cb1b71be18fd1db7c2694cfe33e1c77c4bf979a",
@@ -1539,7 +1559,7 @@
     "AmericanPutScheduleConsecutiveExchangeProve/Ordering.lean": "546318d3c76ff8cacade5fb7161058b979858ab88f1f498c27694d1ffa33f9ae",
     "AmericanPutScheduleConsecutiveExchangeProve/Prices.lean": "28b8ab8ba7f5fd0d68525e331e78a92ff85c9b1844d94e70a9b3b8482fa833fe",
     "AmericanPutScheduleConsecutiveExchangeProve/Ranks.lean": "c3d1a23ab1d1434e8d746126198768469b60d5fffd78c003ff246919de6822cd",
-    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "ff83d2408b683472360cf88b2ce8ca58ee0d1b7e10a3869ad09371d9a5df4e40",
+    "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": "3d112fc65128ba76c5adf020f4b195bce8fe0437b484bc100c57086d70cbdb9c",
     "AmericanPutScheduleConsecutiveExchangeProve/Tree.lean": "c566e8ed54ac99f7d5de427ec1789efdaec48ef68e97bbf83a5f555f5ff7e28c",
     "AmericanPutScheduleConsecutiveExchangeProve/Variance.lean": "d79d81d37793948292d931a4fa47ff6840b1babbae150e607ff89fd57f552646",
     "AmericanPutScheduleConsecutiveExchangeProve/Witness.lean": "b6bd790e447b1e208d8b12c993df7f5e7d24907b92c37264b98938e82334277a",
@@ -1945,8 +1965,8 @@
       "unclosed_string": false
     },
     "AmericanPutScheduleConsecutiveExchangeProve/Sanity.lean": {
-      "code_sha256": "0566402914a718a48f9981dc3b5d3216c521885b0c6df1d87fb6d2eed23c2a3b",
-      "code_lines": 267,
+      "code_sha256": "0a16f3ec4cae9f11caaa6128a2722f90c4effd1634b84ecda4c5663f07a798c5",
+      "code_lines": 272,
       "doc_slots": [
         [
           7,
@@ -2097,6 +2117,11 @@
           252,
           false,
           "mod_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
         ]
       ],
       "has_guard_msgs": false,
@@ -2187,8 +2212,8 @@
       "unclosed_string": false
     },
     "AmericanPutScheduleConsecutiveExchangeProve/Verify.lean": {
-      "code_sha256": "49f9c937d96e41df3e0f0c7f72d4588fdb5048711980e2977f4b817420cc08e9",
-      "code_lines": 212,
+      "code_sha256": "e93515e7564dfaf9dddb5fe7f7e76fbae57fb89909bfe0e9892691be0e637866",
+      "code_lines": 213,
       "doc_slots": [],
       "has_guard_msgs": false,
       "unclosed_comment": false,
@@ -2275,11 +2300,13 @@
       "AmericanPutScheduleConsecutiveExchangeProveSanity.price_one_step",
       "AmericanPutScheduleConsecutiveExchangeProveSanity.cross_spread_flat",
       "AmericanPutScheduleConsecutiveExchangeProveSanity.not_passes_flat_spread",
-      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le"
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.price_flat_spread_le",
+      "AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_application"
     ],
     "nonvacuous_witnesses": 3,
-    "positive_tests": 27,
+    "positive_tests": 28,
     "negative_tests": 18,
     "errors": []
-  }
+  },
+  "axioms_out": "AmericanPutScheduleConsecutiveExchangeProve/axioms.out"
 }

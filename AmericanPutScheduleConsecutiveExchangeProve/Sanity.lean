@@ -383,4 +383,12 @@ theorem failed_cut_witness_nonvacuous :
   obtain ⟨n,A,B,U,W,j,m,hj,hjn,hm,hmj,hδ,_⟩ := failed_cut_witness_hypotheses
   exact ⟨n,A,B,U,W,j,m,hj,hjn,hm,hmj,hδ,trivial⟩
 
+/-- `consecutive_comparison` applied to the order `(spread, flat)` and two members of its
+list. Universal maximality of this order is equivalent to its neighbouring test. -/
+theorem consecutive_comparison_application :
+    IsUniversalMax ![spreadLaw, flatLaw] ![spreadLaw, flatLaw] ↔
+      NeighboursPass ![spreadLaw, flatLaw] :=
+  consecutive_comparison (n := 2) (T := 2) le_rfl le_rfl ![spreadLaw, flatLaw]
+    _ (.head _) _ (.tail _ (.tail _ (.head _)))
+
 end AmericanPutScheduleConsecutiveExchangeProveSanity

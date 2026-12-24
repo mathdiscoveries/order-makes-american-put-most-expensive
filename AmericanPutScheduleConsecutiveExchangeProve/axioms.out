@@ -312,3 +312,6 @@
 'AmericanPutScheduleConsecutiveExchangeProveSanity.failed_cut_witness_nonvacuous' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'AmericanPutScheduleConsecutiveExchangeProveSanity.consecutive_comparison_application' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

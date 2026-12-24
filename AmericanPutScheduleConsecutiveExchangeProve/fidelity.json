@@ -1,16 +1,15 @@
 {
   "schema_version": 2,
-  "target": "AmericanPutScheduleConsecutiveExchangeProve",
   "discipline": "econ-finance",
-  "sources_sha256": "8ef4e874854b173a910a96e0b2d974287650610c02a99c38482ae46bfd5f319f",
+  "sources_sha256": "a2a98fd48385268ad40c78db862649abe97553cd75393b001e86580bc9992159",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
-    "axiom_reports": 210,
+    "axiom_reports": 211,
     "specification_definitions": 14,
     "compared_theorems": 5,
-    "supporting": 205,
-    "note": "Verify.lean executes #print axioms on all 210 public theorems (5 compared theorems listed in comparator.json, 157 supporting library theorems, and 48 sanity and nonvacuity witness theorems in Sanity.lean); all 210 use only standard Lean axioms (propext, Classical.choice, Quot.sound) with allow_native_decide = false. The 14 specification definitions in Defs.lean/Challenge.lean (plus Law.mk) and internal helper definitions/structures/abbrevs lack standalone #print axioms queries; their axiom dependencies are checked transitively through the 210 queried theorems and verified against Challenge.lean by the spec comparator (21 checked items: 5 theorems and 16 specification definition/constructor declarations, 0 mismatches)."
+    "supporting": 206,
+    "note": "Verify.lean queries #print axioms for all 211 theorems across the library and Sanity.lean (5 compared theorems, 157 supporting library theorems in AmericanPutScheduleConsecutiveExchangeProve, and 49 sanity theorems in AmericanPutScheduleConsecutiveExchangeProveSanity), all using only propext, Classical.choice, and Quot.sound. The 72 value definitions, abbreviations, and structures (including the 14 public specification definitions in Challenge.lean / Defs.lean, corresponding to 16 spec-comparator constants and 130 kernel constants in trusted_definition_surface) do not have standalone #print axioms queries, though every specification definition used by the theorems is transitively covered."
   },
   "claims": [
     {
@@ -82,185 +81,185 @@
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
       "kind": "junk_value_api",
-      "justification": "Uses Real iSup over Fin n, which returns junk 0 only when n = 0. Law.maxEntry appears only in failed_cut_witness, whose hypotheses 1 ≤ j and j < n enforce n ≥ 2 > 0, so Fin n is finite and nonempty and iSup equals the exact maximum entry; verified by Sanity.maxEntry_spread and Gap.max_prod."
+      "justification": "Uses iSup over Fin n. Only invoked in failed_cut_witness under 1 ≤ j < n (forcing n ≥ 2), so Fin n is nonempty and finite; Gap.max_prod and Gap.prefix_gap prove iSup attains the true maximum."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
       "kind": "division_operator",
-      "justification": "Divides by (n : ℝ), which could yield junk 0 only if n = 0. Law.variance appears only in variance_order_criterion, which enforces hn : 2 ≤ n, guaranteeing (n : ℝ) ≥ 2 > 0."
+      "justification": "Real division by (n : ℝ). Only invoked in variance_order_criterion under 2 ≤ n, where (n : ℝ) > 0 strictly, avoiding division-by-zero junk values."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (not flagged by the kernel audit): the subtraction (A.val i - 1) is in ℝ, not truncating Nat subtraction."
+      "justification": "Static false positive: A.val i - 1 is subtraction in ℝ, not truncating subtraction in ℕ."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
       "kind": "nat_truncating_sub",
-      "justification": "Nat subtraction n - j in m ≤ j * (n - j) is guarded by the preceding hypothesis j < n, so n - j ≥ 1 and never truncates."
+      "justification": "Natural subtraction n - j in m ≤ j * (n - j) is explicitly guarded by the preceding hypothesis j < n, so n - j ≥ 1 without underflow."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
       "kind": "division_operator",
-      "justification": "Divides by (n : ℝ) ^ T. Every compared theorem invoking price/expectedPayoff enforces 2 ≤ n (explicitly in consecutive_comparison and variance_order_criterion, and via 1 ≤ j < n in failed_cut_witness), so (n : ℝ) ^ T > 0."
+      "justification": "Real division by (n : ℝ) ^ T. Every compared theorem invoking price/expectedPayoff enforces n ≥ 2 (either 2 ≤ n or 1 ≤ j < n), so (n : ℝ) ^ T > 0."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
       "kind": "nat_truncating_sub",
-      "justification": "Static-only false positive (not flagged by the kernel audit): the subtraction k (τ ω).val - stock L s ω (τ ω).val is in ℝ, not truncating Nat subtraction."
+      "justification": "Static false positive: k (τ ω).val - stock L s ω (τ ω).val is subtraction in ℝ, not truncating subtraction in ℕ."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
       "kind": "division_operator",
-      "justification": "Divides by (n : ℝ) ^ (U.length + 2) and takes the real inverse ((U.map Law.maxEntry).prod)⁻¹. Hypotheses 1 ≤ j < n force n ≥ 2 > 0, and every entry of every law is strictly positive (Law.pos), so the product of maxEntry over U is strictly positive (explicitly proved as the first conjunct 0 < ((U.map Law.maxEntry).prod)⁻¹)."
+      "justification": "Real division by (n : ℝ) ^ (U.length + 2) and real reciprocal of (U.map Law.maxEntry).prod. Hypothesis 1 ≤ j < n ensures n ≥ 2, so the power denominator is strictly positive, and Gap.max_prod proves (U.map Law.maxEntry).prod > 0 (also asserted explicitly in the theorem's first conjunct)."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.failed_cut_witness",
       "kind": "nat_truncating_sub",
-      "justification": "Nat subtraction n - j in hmj : m ≤ j * (n - j) is guarded by hjn : j < n, so n - j ≥ 1 and never truncates."
+      "justification": "Natural subtraction n - j in m ≤ j * (n - j) is explicitly guarded by (hjn : j < n), so n - j ≥ 1 without underflow."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.four_laws_not_transitive",
       "kind": "division_operator",
-      "justification": "Real division by the constant nonzero literal 58 : ℝ."
+      "justification": "Real division by the literal nonzero constant 58."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.price",
       "kind": "junk_value_api",
-      "justification": "Uses Real iSup over the subtype {τ : (Fin T → Fin n) → Fin (T + 1) // IsStoppingTime L τ}. This subtype is always finite and always nonempty (witnessed by constant stopping time τ = 0, Tree.now L), so the range is finite and nonempty and iSup is always the exact attained maximum (proved in Tree.optimal)."
+      "justification": "Uses iSup over {τ // IsStoppingTime L τ}. This subtype is always finite and nonempty (inhabited by the constant zero stopping time Tree.now L), and Tree.optimal proves the supremum is an attained maximum."
     },
     {
       "declaration": "AmericanPutScheduleConsecutiveExchangeProve.three_laws_not_transitive",
       "kind": "division_operator",
-      "justification": "Real division by the constant nonzero literal 30 : ℝ."
+      "justification": "Real division by the literal nonzero constant 30."
     }
   ],
   "domain_model_checks": [
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work as a finite n-atom equal-weight positive mean-one return law, specializing discrete-time finite-support multiplicative martingale return factors as in Cox, Ross, and Rubinstein, 'Option pricing: A simplified approach', Journal of Financial Economics 7(3), 1979, pp. 229-263; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the problem setup of the write-up as an equally weighted n-atom strictly positive real return distribution with mean one, ordered nondecreasingly with repetitions allowed.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Matches the claimed theorem scope exactly: nondecreasing (allowing repeated entries) n-tuple of strictly positive real numbers summing to n, so uniform sampling over Fin n gives a positive mean-one return factor for n ≥ 1; real entries are permitted with rationals as a special case."
+      "notes": "Matches the claimed discrete uniform n-atom positive mean-one return law over ℝ with arbitrary n ≥ 2 and ties allowed."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.stock",
       "discipline": "econ-finance",
-      "canonical_reference": "Cox, Ross, and Rubinstein, 'Option pricing: A simplified approach', Journal of Financial Economics 7(3), 1979, pp. 229-263, and Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer, 2004, Ch. 1; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Steven E. Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer (2004), Chapter 1 and Chapter 4 (discrete-time multiplicative asset price process); stated in the problem setup of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact discrete-time multiplicative price process M_t = s · ∏_{i < t} X_i with empty product M_0 = s."
+      "notes": "Exact multiplicative stock price M_t = s * ∏_{i < t} X_i with empty product 1 at t = 0."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsStoppingTime",
       "discipline": "econ-finance",
-      "canonical_reference": "Shiryaev, Optimal Stopping Rules, Springer, 1978, Ch. 2, and Chow, Robbins, and Siegmund, Great Expectations: The Theory of Optimal Stopping, Houghton Mifflin, 1971, Ch. 1; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Steven E. Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer (2004), Chapter 4 (stopping times for a discrete-time filtration); stated in the problem setup of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact finite-space stopping-time measurability for the natural filtration generated by realized return values (trivial at date 0), taking values in {0, ..., T}; explicitly compares realized values (L i).val (ω i) rather than raw indices ω i so tied atoms cannot be split."
+      "notes": "On the finite sample space Fin T → Fin n, equality of τ ω and τ ω' whenever realized return values match for all i < τ ω is equivalent to measurability with respect to the value-generated filtration σ(X_1, ..., X_t) with trivial F_0, preventing discrimination between tied atoms."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.expectedPayoff",
       "discipline": "econ-finance",
-      "canonical_reference": "Bensoussan, 'On the theory of option pricing', Acta Applicandae Mathematicae 2(2), 1984, pp. 139-158, and Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Steven E. Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer (2004), Chapter 4 (expected discounted payoff of an American derivative at a stopping time); stated in the problem setup of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact expectation E[(k_τ - M_τ)^+] under independent uniform draws over Fin T → Fin n (each path weighted 1 / n ^ T, with n ≥ 2 in all main theorems)."
+      "notes": "Exact independent uniform product expectation E[(k_τ - M_τ)^+] over all n^T sample paths."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.price",
       "discipline": "econ-finance",
-      "canonical_reference": "Snell, 'Applications of martingale system theorems', Transactions of the American Mathematical Society 73(2), 1952, pp. 293-312, and Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4 (Theorem 4.4.1); stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Steven E. Shreve, Stochastic Calculus for Finance I: The Binomial Asset Pricing Model, Springer (2004), Chapter 4 (optimal stopping representation of American option prices); stated in the problem setup of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact discrete-time discounted American put price sup_τ E[(k_τ - M_τ)^+] over all value-adapted stopping times τ ∈ {0, ..., T}; supremum is attained over a finite nonempty set (Tree.optimal)."
+      "notes": "Exact supremum (attained maximum by finiteness and nonemptiness) of expectedPayoff over all valid stopping times."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsStrikePath",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work (generalizing deterministic discounted constant strikes k_t = K / (1 + r)^t in discrete-time American put pricing, Shreve, Stochastic Calculus for Finance I, Springer, 2004, Ch. 4); stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the problem setup of the write-up as any deterministic real vector k_0 ≥ k_1 ≥ ... ≥ k_T > 0.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact deterministic nonincreasing positive strike vector k_0 ≥ k_1 ≥ ... ≥ k_T > 0; values at t > T are never read by expectedPayoff or price."
+      "notes": "Encodes k_0 ≥ k_1 ≥ ... ≥ k_T > 0 on dates 0, ..., T; entries beyond T never enter the pricing recursion."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.topSum",
       "discipline": "econ-finance",
-      "canonical_reference": "Marshall, Olkin, and Arnold, Inequalities: Theory of Majorization and Its Applications, 2nd ed., Springer, 2011, Ch. 1 (Definition A.2), and Hardy, Littlewood, and Pólya, Inequalities, Cambridge University Press, 1934; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Albert W. Marshall, Ingram Olkin, and Barry C. Arnold, Inequalities: Theory of Majorization and Its Applications, 2nd ed., Springer (2011), Chapter 1 (partial sums of largest entries for weak submajorization); stated in the problem setup of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact sum S_m(D) of the m largest elements of a finite real multiset D counted with multiplicity, with S_0(D) = 0."
+      "notes": "Exact sum S_m(D) of the m largest entries of a finite real multiset D with multiplicity, with topSum 0 D = 0."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.cross",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the problem setup of the write-up as the multiset D_j(A, B) = {a_i b_l : 1 ≤ l ≤ j < i ≤ n}.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact multiset D_j(A, B) = {a_i b_l : 1 ≤ l ≤ j < i ≤ n} translated to zero-based Fin n indices (l < j ≤ i) with multiplicities preserved via Multiset.map."
+      "notes": "Exact zero-indexed multiset of j * (n - j) cross-products A.val(a) * B.val(b) with b < j ≤ a, preserving multiplicities."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.Passes",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work (applying weak submajorization from Marshall, Olkin, and Arnold, Inequalities: Theory of Majorization and Its Applications, 2nd ed., Springer, 2011, Ch. 1, to each cut cross-product multiset); stated in the opening definitions of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the problem setup of the write-up as the pairwise relation A ⪰ B comparing S_m(D_j(A, B)) ≥ S_m(D_j(B, A)) for all 1 ≤ j < n and 1 ≤ m ≤ j(n - j).",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact pairwise comparison A ⪰ B requiring topSum m (cross j B A) ≤ topSum m (cross j A B) for all 1 ≤ j < n and 1 ≤ m ≤ j * (n - j)."
+      "notes": "Exact transcription of the weak submajorization test across all allowed cuts and ranks."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.NeighboursPass",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the Theorem section (assertion 3) of the write-up as L_i ⪰ L_{i+1} for all 1 ≤ i < T.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact consecutive-pair condition ∀ i with i + 1 < T, Passes (L i) (L (i + 1))."
+      "notes": "Exact zero-indexed transcription of the adjacent-pair condition across all i with i + 1 < T."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMax",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the Theorem section (assertion 1) of the write-up as universal price maximality over all permutations, positive spots, and strike paths.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact universal maximality of schedule S over all permutations p : Equiv.Perm (Fin T), spots s > 0, and strike paths IsStrikePath T k."
+      "notes": "Exact universal quantification over all Equiv.Perm (Fin T), s > 0, and IsStrikePath T k."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.IsUniversalMin",
       "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work; stated in the main theorem statement of the write-up and Challenge.lean.",
+      "canonical_reference": "Defined by this work; stated in the Theorem section (assertion 2) of the write-up as universal price minimality over all permutations, positive spots, and strike paths.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact universal minimality of schedule S over all permutations p : Equiv.Perm (Fin T), spots s > 0, and strike paths IsStrikePath T k."
+      "notes": "Exact universal quantification over all Equiv.Perm (Fin T), s > 0, and IsStrikePath T k."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law.maxEntry",
       "discipline": "econ-finance",
-      "canonical_reference": "Standard maximum of a finite real set (e.g., Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill, 1976, Ch. 1); stated in the quantitative witness theorem of the write-up and Challenge.lean.",
+      "canonical_reference": "Walter Rudin, Principles of Mathematical Analysis, 3rd ed., McGraw-Hill (1976), Chapter 1 (supremum and maximum of finite subsets of ℝ), applied to the support of a discrete return law; stated in the quantitative witness theorem of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact maximum entry max H = ⨆ i : Fin n, H.val i for n ≥ 1 (enforced by 1 ≤ j < n wherever used)."
+      "notes": "Exact support maximum over Fin n for n ≥ 1 (enforced by 1 ≤ j < n at every theorem use site)."
     },
     {
       "decl": "AmericanPutScheduleConsecutiveExchangeProve.Law.variance",
       "discipline": "econ-finance",
-      "canonical_reference": "Feller, An Introduction to Probability Theory and Its Applications, Vol. I, 3rd ed., Wiley, 1968, Ch. IX, §4 (variance of a discrete random variable); stated in the existence and uniqueness theorem of the write-up and Challenge.lean.",
+      "canonical_reference": "William Feller, An Introduction to Probability Theory and Its Applications, Vol. 1, 3rd ed., Wiley (1968), Chapter IX (variance of a discrete random variable); stated in the Theorem section of this work.",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Exact variance n⁻¹ ∑_i (a_i - 1)² of a mean-one uniform n-atom law for n ≥ 1 (enforced by 2 ≤ n wherever used)."
+      "notes": "Exact population variance (∑_i (A.val i - 1)^2) / n of a mean-one uniform n-atom law for n ≥ 1 (enforced by 2 ≤ n at every theorem use site)."
     }
   ]
 }

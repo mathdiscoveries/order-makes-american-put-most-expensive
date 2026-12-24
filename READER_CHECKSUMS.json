@@ -12,18 +12,18 @@
     },
     {
       "path": "AmericanPutScheduleConsecutiveExchangeProve/fidelity.json",
-      "source_sha256": "0cf2c76ec7f6b3e340cdfe3ab25a94dd8e49bcbfae9a4077f81e3b525bf65e01",
-      "source_lines": 291,
-      "reader_sha256": "f44421b93982dd1775a3a15e6bf2ee80640c321eb1f387a4ab340cab96d4581a",
-      "reader_lines": 266,
+      "source_sha256": "267ccdc87ef87516c78f365b484cee88031fa7e867427e528536b44735ab0b81",
+      "source_lines": 289,
+      "reader_sha256": "6e6e55af9b2518261a070999b860ced1a88a8e08e0f3c6e20e6de88a4f986f92",
+      "reader_lines": 265,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "AmericanPutScheduleConsecutiveExchangeProve/receipt.json",
-      "source_sha256": "4a85e96bd28f1d30794631468334753845ef71a97e155b67ccfc6fc704625585",
-      "source_lines": 2505,
-      "reader_sha256": "4b23e05ec21ad74b10d9854395eddf1b56cac494a7dc699f88fec596b6dc2fa2",
-      "reader_lines": 2285,
+      "source_sha256": "85ced802dfc938c7da6560b68e5d276c18090bd03d6c56c0e435ca39d4bf2e59",
+      "source_lines": 2573,
+      "reader_sha256": "095a85411b6af0478ffe801cb5c024b0345bf641f85a13d06e03b817b02f2a83",
+      "reader_lines": 2312,
       "summary": "standalone reader metadata export"
     },
     {
