@@ -15,12 +15,12 @@ classification:
 sources:
   - title: "Consecutive comparisons characterize universally extremal American put schedules"
     authors: ["Tyler B. Hughes"]
-    id: "https://mathdiscoveries.org/results/order-makes-american-put-most-expensive"
+    id: "https://doi.org/10.5281/zenodo.25627030"
     type: original-proof
-    location: "sources/target.md and sources/proof.md, Sections 1 through 7"
+    location: "https://doi.org/10.5281/zenodo.25627030"
     relationship: other
     author_endorsement: participated
-    note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/order-makes-american-put-most-expensive."
   - title: "Convex order for path-dependent derivatives: a dynamic programming approach"
     authors: ["Pagès"]
     id: "arXiv:1407.6348"
