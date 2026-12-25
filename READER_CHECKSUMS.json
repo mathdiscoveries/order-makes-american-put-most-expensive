@@ -28,11 +28,11 @@
     },
     {
       "path": "CITATION.cff",
-      "source_sha256": "753a3acb53c3abdd4c952a848b97ee4ace260b1a11e5c11c171e7439af6b1886",
+      "source_sha256": "9bcffbf29e197677a73ab1d53723781d4c3ba155897ec473669b56097042e4f8",
       "source_lines": 10,
-      "reader_sha256": "9bcffbf29e197677a73ab1d53723781d4c3ba155897ec473669b56097042e4f8",
-      "reader_lines": 10,
-      "summary": "reader prose normalized"
+      "reader_sha256": "cebd877439297b59d1c4d000ce84958b749984021b3aa9561cfd563770623068",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
