@@ -3,7 +3,7 @@
 > This package omits the external script described here.
 
 Claim: Consecutive comparisons characterize universally extremal American put schedules
-Pod: american-put-schedule-consecutive-exchange-prove; role: novelty.
+Role: novelty.
 Written with the external script (the literature-search skill).
 
 ## Budget
@@ -28,10 +28,10 @@ Original: fixed n,T>=2; laws are n equally weighted positive atoms with mean 1; 
 | 2026-12-24T08:53:49Z | oeis |  |  | optimal stopping permutation | 1 | 1 | records/20261224T085349Z-oeis-optimal-stopping-permutation.json |
 | 2026-12-24T08:53:49Z | arxiv |  |  | abs:"American option" AND abs:"convex order" | 3 | 3 | records/20261224T085349Z-arxiv-abs-american-option-and-abs-convex-order.json |
 | 2026-12-24T08:53:49Z | hexagon |  |  | American put ordering of return distributions price | 0 | 0 | records/20261224T085349Z-hexagon-american-put-ordering-of-return-distribu.json |
-| 2026-12-24T08:53:49Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | optimal ordering of independent observations optimal stopping adjacent pairwise interchange nontransitive |  | 10 | records/20261224T085349Z-scholar-optimal-ordering-of-independent-observat.json |
+| 2026-12-24T08:53:49Z | scholar |  | novelty | optimal ordering of independent observations optimal stopping adjacent pairwise interchange nontransitive |  | 10 | records/20261224T085349Z-scholar-optimal-ordering-of-independent-observat.json |
 | 2026-12-24T08:53:49Z | zbmath |  |  | American put option volatility order | 24 | 10 | records/20261224T085349Z-zbmath-american-put-option-volatility-order.json |
-| 2026-12-24T08:53:52Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | American put time-dependent volatility order of volatilities rearrangement price comparison |  | 10 | records/20261224T085352Z-scholar-american-put-time-dependent-volatility-o.json |
-| 2026-12-24T08:53:49Z | core | american-put-schedule-consecutive-exchange-prove | novelty | weak majorization products convex order American option permutation of returns | 218819290 | 10 | records/20261224T085349Z-core-weak-majorization-products-convex-order.json |
+| 2026-12-24T08:53:52Z | scholar |  | novelty | American put time-dependent volatility order of volatilities rearrangement price comparison |  | 10 | records/20261224T085352Z-scholar-american-put-time-dependent-volatility-o.json |
+| 2026-12-24T08:53:49Z | core |  | novelty | weak majorization products convex order American option permutation of returns | 218819290 | 10 | records/20261224T085349Z-core-weak-majorization-products-convex-order.json |
 | 2026-12-24T08:53:51Z | arxiv |  |  | abs:"optimal stopping" AND abs:"optimal ordering" | 1 | 1 | records/20261224T085351Z-arxiv-abs-optimal-stopping-and-abs-optimal-ord.json |
 | 2026-12-24T08:53:51Z | hexagon |  |  | optimal stopping order of random variables | 2 | 2 | records/20261224T085351Z-hexagon-optimal-stopping-order-of-random-variabl.json |
 | 2026-12-24T08:53:52Z | zbmath |  |  | order of observation optimal stopping |  | 0 | error: HTTP 502: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>502 Proxy Error</title> </head><body> <h1>Proxy Error</h1> <p>The proxy server received a |
@@ -42,11 +42,11 @@ Original: fixed n,T>=2; laws are n equally weighted positive atoms with mean 1; 
 | 2026-12-24T08:54:53Z | se/math |  |  | American put order of volatilities | 1 | 1 | records/20261224T085453Z-se/math-american-put-order-of-volatilities.json |
 | 2026-12-24T08:54:53Z | openalex |  |  | American put order of return distributions permutation of periods | 13038 | 10 | records/20261224T085453Z-openalex-american-put-order-of-return-distributio.json |
 | 2026-12-24T08:54:53Z | oeis |  |  | nontransitive dice | 2 | 2 | records/20261224T085453Z-oeis-nontransitive-dice.json |
-| 2026-12-24T08:54:53Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | American option value sequence of return distributions order matters higher variance first Bermudan convex order |  | 10 | records/20261224T085453Z-scholar-american-option-value-sequence-of-return.json |
+| 2026-12-24T08:54:53Z | scholar |  | novelty | American option value sequence of return distributions order matters higher variance first Bermudan convex order |  | 10 | records/20261224T085453Z-scholar-american-option-value-sequence-of-return.json |
 | 2026-12-24T08:54:56Z | openalex |  |  | selection of order of observation in optimal stopping problems | 122579 | 10 | records/20261224T085456Z-openalex-selection-of-order-of-observation-in-opt.json |
 | 2026-12-24T08:54:55Z | arxiv |  |  | abs:"American put" AND abs:"majorization" | 0 | 0 | records/20261224T085455Z-arxiv-abs-american-put-and-abs-majorization.json |
-| 2026-12-24T08:54:53Z | core | american-put-schedule-consecutive-exchange-prove | novelty | optimal ordering of random variables in optimal stopping problem | 232863254 | 10 | records/20261224T085453Z-core-optimal-ordering-of-random-variables-in.json |
-| 2026-12-24T08:54:57Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | timing of uncertainty resolution American option value volatility early versus late same terminal distribution |  | 10 | records/20261224T085457Z-scholar-timing-of-uncertainty-resolution-america.json |
+| 2026-12-24T08:54:53Z | core |  | novelty | optimal ordering of random variables in optimal stopping problem | 232863254 | 10 | records/20261224T085453Z-core-optimal-ordering-of-random-variables-in.json |
+| 2026-12-24T08:54:57Z | scholar |  | novelty | timing of uncertainty resolution American option value volatility early versus late same terminal distribution |  | 10 | records/20261224T085457Z-scholar-timing-of-uncertainty-resolution-america.json |
 | 2026-12-24T08:54:56Z | hexagon |  |  | American put convex order | 0 | 0 | records/20261224T085456Z-hexagon-american-put-convex-order.json |
 | 2026-12-24T08:55:01Z | arxiv |  |  | abs:"American options" AND abs:"stochastic dominance" | 0 | 0 | records/20261224T085501Z-arxiv-abs-american-options-and-abs-stochastic.json |
 | 2026-12-24T08:54:53Z | zbmath |  |  | optimal ordering optimal stopping independent random variables | 8 | 8 | records/20261224T085453Z-zbmath-optimal-ordering-optimal-stopping-indepe.json |
@@ -57,11 +57,11 @@ Original: fixed n,T>=2; laws are n equally weighted positive atoms with mean 1; 
 | 2026-12-24T08:56:51Z | arxiv |  |  | abs:"optimal stopping" AND abs:"martingale" AND abs:"permutation" | 0 | 0 | records/20261224T085651Z-arxiv-abs-optimal-stopping-and-abs-martingale.json |
 | 2026-12-24T08:56:51Z | hexagon |  |  | Bermudan option volatility monotonicity | 0 | 0 | records/20261224T085651Z-hexagon-bermudan-option-volatility-monotonicity.json |
 | 2026-12-24T08:56:52Z | openalex |  |  | adjacent pairwise interchange sequencing nontransitive precedence relation optimal sequence | 0 | 0 | records/20261224T085652Z-openalex-adjacent-pairwise-interchange-sequencing.json |
-| 2026-12-24T08:56:52Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | "Selection of order of observation in optimal stopping problems" American option |  | 1 | records/20261224T085651Z-scholar-selection-of-order-of-observation-in-opt.json |
+| 2026-12-24T08:56:52Z | scholar |  | novelty | "Selection of order of observation in optimal stopping problems" American option |  | 1 | records/20261224T085651Z-scholar-selection-of-order-of-observation-in-opt.json |
 | 2026-12-24T08:56:51Z | zbmath |  |  | optimal stopping majorization |  | 0 | error: HTTP 502: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd"> <html><head> <title>502 Proxy Error</title> </head><body> <h1>Proxy Error</h1> <p>The proxy server received a |
-| 2026-12-24T08:56:54Z | scholar | american-put-schedule-consecutive-exchange-prove | novelty | American put reversed order of returns price asymmetry volatility term structure decreasing maximizes theorem |  | 10 | records/20261224T085653Z-scholar-american-put-reversed-order-of-returns-p.json |
+| 2026-12-24T08:56:54Z | scholar |  | novelty | American put reversed order of returns price asymmetry volatility term structure decreasing maximizes theorem |  | 10 | records/20261224T085653Z-scholar-american-put-reversed-order-of-returns-p.json |
 | 2026-12-24T08:56:53Z | arxiv |  |  | abs:"Bermudan" AND abs:"volatility" AND abs:"monotonicity" | 0 | 0 | records/20261224T085653Z-arxiv-abs-bermudan-and-abs-volatility-and-abs.json |
-| 2026-12-24T08:56:52Z | core | american-put-schedule-consecutive-exchange-prove | novelty | American put option time-dependent volatility order of periods comparison theorem | 219436269 | 10 | records/20261224T085652Z-core-american-put-option-time-dependent-volat.json |
+| 2026-12-24T08:56:52Z | core |  | novelty | American put option time-dependent volatility order of periods comparison theorem | 219436269 | 10 | records/20261224T085652Z-core-american-put-option-time-dependent-volat.json |
 | 2026-12-24T08:56:59Z | arxiv |  |  | abs:"nontransitive" AND abs:"scheduling" | 0 | 0 | records/20261224T085659Z-arxiv-abs-nontransitive-and-abs-scheduling.json |
 | 2026-12-24T08:56:54Z | zbmath |  |  | comparison American options stochastic order discrete time | 7 | 7 | records/20261224T085654Z-zbmath-comparison-american-options-stochastic-o.json |
 | 2026-12-24T08:56:51Z | datacite |  |  | Hordijk AND stopping | 0 | 0 | records/20261224T085651Z-datacite-hordijk-and-stopping.json |

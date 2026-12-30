@@ -1,4 +1,4 @@
-# Consecutive comparisons characterize universally extremal American put schedules
+# Which order makes an American put most expensive?
 
 Which order of the return laws gives the most expensive American put for every contract in the model? Only consecutive pairs in the proposed order need to be tested. The same comparisons decide whether the reverse order always gives the least expensive put.
 
